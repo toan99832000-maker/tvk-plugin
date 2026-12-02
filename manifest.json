@@ -1,0 +1,17 @@
+{
+    "cap_nhat":  "2026-12-02T09:27:26",
+    "goi":  [
+                {
+                    "id":  "tvk_capnhat",
+                    "ten":  "TVK Cap nhat",
+                    "version":  "1.0",
+                    "file":  "tvk_capnhat-1.0.rbz",
+                    "sha256":  "147ef32353f952565587cf37e32e30c8d98b45e34ab8516f05e712ef23847ff8",
+                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.0/tvk_capnhat-1.0.rbz",
+                    "tat_ca":  true
+                }
+            ],
+    "ma":  {
+
+           }
+}
