@@ -1,15 +1,6 @@
 {
-    "cap_nhat":  "2026-12-02T09:43:26",
+    "cap_nhat":  "2026-12-02T17:14:21",
     "goi":  [
-                {
-                    "id":  "khoa_hoc_la",
-                    "ten":  "ວິດີໂອແນະນຳ",
-                    "version":  "1.0",
-                    "file":  "khoa_hoc_la-1.0.rbz",
-                    "sha256":  "6c4d2ef4f0c4fd8af943e2cb2bc0b29474ece90d831483574d0d4c7a5829148c",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/khoa_hoc_la-1.0/khoa_hoc_la-1.0.rbz",
-                    "dich":  "la_goc"
-                },
                 {
                     "id":  "tvk_capnhat",
                     "ten":  "TVK Cap nhat",
@@ -18,6 +9,15 @@
                     "sha256":  "b2643837cdb429420e5db9b8b61869b9115479f3a959a279935e5ae81a207bb9",
                     "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.1/tvk_capnhat-1.1.rbz",
                     "tat_ca":  true
+                },
+                {
+                    "id":  "khoa_hoc_la",
+                    "ten":  "ວິດີໂອແນະນຳ",
+                    "version":  "1.1",
+                    "file":  "khoa_hoc_la-1.1.rbz",
+                    "sha256":  "c8802f8371f50c9af9cbb5f294588a99424e204d4c959bada670156bddf2a380",
+                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/khoa_hoc_la-1.1/khoa_hoc_la-1.1.rbz",
+                    "dich":  "la_goc"
                 }
             ],
     "ma":  {
