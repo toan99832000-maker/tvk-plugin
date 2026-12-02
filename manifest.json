@@ -1,26 +1,34 @@
 {
-    "cap_nhat":  "2026-12-02T17:14:21",
-    "goi":  [
-                {
-                    "id":  "tvk_capnhat",
-                    "ten":  "TVK Cap nhat",
-                    "version":  "1.1",
-                    "file":  "tvk_capnhat-1.1.rbz",
-                    "sha256":  "b2643837cdb429420e5db9b8b61869b9115479f3a959a279935e5ae81a207bb9",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.1/tvk_capnhat-1.1.rbz",
-                    "tat_ca":  true
-                },
-                {
-                    "id":  "khoa_hoc_la",
-                    "ten":  "ວິດີໂອແນະນຳ",
-                    "version":  "1.1",
-                    "file":  "khoa_hoc_la-1.1.rbz",
-                    "sha256":  "c8802f8371f50c9af9cbb5f294588a99424e204d4c959bada670156bddf2a380",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/khoa_hoc_la-1.1/khoa_hoc_la-1.1.rbz",
-                    "dich":  "la_goc"
-                }
-            ],
-    "ma":  {
-
-           }
+  "cap_nhat": "2026-12-02T18:30:46",
+  "goi": [
+    {
+      "id": "tvk_capnhat",
+      "ten": "TVK Cap nhat",
+      "version": "1.1",
+      "file": "tvk_capnhat-1.1.rbz",
+      "sha256": "b2643837cdb429420e5db9b8b61869b9115479f3a959a279935e5ae81a207bb9",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.1/tvk_capnhat-1.1.rbz",
+      "tat_ca": true
+    },
+    {
+      "id": "khoa_hoc_la",
+      "ten": "ວິດີໂອແນະນຳ",
+      "version": "1.1",
+      "file": "khoa_hoc_la-1.1.rbz",
+      "sha256": "c8802f8371f50c9af9cbb5f294588a99424e204d4c959bada670156bddf2a380",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/khoa_hoc_la-1.1/khoa_hoc_la-1.1.rbz",
+      "dich": "la_goc"
+    },
+    {
+      "id": "cnc_la",
+      "ten": "ຫຼັກສູດ SketchUp CNC 2026",
+      "version": "1.0",
+      "file": "SketchUp_CNC_2026_LA_Setup.exe",
+      "dich": "chay",
+      "can_ma": true,
+      "sha256": "1570cf7bcbd6ec273f9b0772155429529f9722436b3d0c2ffadd1a2e973d24f4",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_la-1.0/SketchUp_CNC_2026_LA_Setup.exe"
+    }
+  ],
+  "ma": {}
 }
