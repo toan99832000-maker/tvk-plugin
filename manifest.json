@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-02T18:30:46",
+  "cap_nhat": "2026-12-02T18:31:46",
   "goi": [
     {
       "id": "tvk_capnhat",
@@ -28,6 +28,24 @@
       "can_ma": true,
       "sha256": "1570cf7bcbd6ec273f9b0772155429529f9722436b3d0c2ffadd1a2e973d24f4",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_la-1.0/SketchUp_CNC_2026_LA_Setup.exe"
+    },
+    {
+      "id": "dtd_vn",
+      "ten": "Sketchup Full PL LA",
+      "version": "2.8.1",
+      "file": "dtd_vn-2.8.1.rbz",
+      "can_ma": true,
+      "sha256": "571e068ca8ff5f2ea9893263c3a053b9f35cf4ea3ab62a7d83ccd749ed23ac37",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_vn-2.8.1/dtd_vn-2.8.1.rbz"
+    },
+    {
+      "id": "thu_vien_khach",
+      "ten": "ຄັງໂມເດວ SketchUp 2026",
+      "version": "2.8",
+      "file": "thu_vien_khach-2.8.rbz",
+      "can_ma": true,
+      "sha256": "edb97e841b0af90dd88f31c3fa6ab7062bf146dd18272ac9af59b66efe92bf5b",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-2.8/thu_vien_khach-2.8.rbz"
     }
   ],
   "ma": {}
