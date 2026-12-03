@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T09:36:38",
+  "cap_nhat": "2026-12-03T09:46:35",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -1225,6 +1225,20 @@
       ],
       "k": {
         "cnc_la": "c693edd6bcf67ee4d616e0bd9f2323d9e441643890454147df87fa46e48d99f8"
+      }
+    },
+    "736fc6fac5a3023a3543400206e405e5": {
+      "q": [
+        "la_cua",
+        "la_nt",
+        "la_tran",
+        "la_tv",
+        "sketchup_full_la",
+        "tl_full"
+      ],
+      "k": {
+        "tl_full": "9b97a0b376da1eca0424923120948256d1464c48a32d0c0aa50331eb16a8540c",
+        "sketchup_full_la": "4051ecd88dec44f6978885f26ad0dcb1eb3faf5614315d760e4ed56097cfca84"
       }
     }
   }
