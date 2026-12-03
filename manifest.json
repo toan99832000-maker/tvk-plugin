@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T10:16:33",
+  "cap_nhat": "2026-12-03T10:16:35",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -1239,19 +1239,6 @@
       "k": {
         "tl_full": "9b97a0b376da1eca0424923120948256d1464c48a32d0c0aa50331eb16a8540c",
         "sketchup_full_la": "4051ecd88dec44f6978885f26ad0dcb1eb3faf5614315d760e4ed56097cfca84"
-      }
-    },
-    "974eb919bc2f705c3c0d2a54959a8c96": {
-      "q": [
-        "*"
-      ],
-      "k": {
-        "cnc_la": "e3fb2e961153d3b8c1fce1fd76d1922fa2fe9eba7080855a07e6efb39ec87a0a",
-        "tl_full": "aa1adfee2d7f409e30e3de25935a587179c0c043c4b1b84373815dd92f1920a9",
-        "tl_pl": "5b6bd071a04c98c3d1c1adf14da2ff09de63afa6e7fb17d4bcd61ae4349dcecb",
-        "sketchup_full_la": "7fd0fe7ba87d1dc990aae7f732301e71ee77a0789d10b56f08185e9f30dbb5ea",
-        "dtd_vn": "43498f0117de0078ee40cd751a2996c76c4b7ecbbef3a0b2673f0c3c2e3c6c1a",
-        "thu_vien_khach": "728bf72a5591ea19df13749da7f9b95d39277bcfedddffcc0ec8ca4fb3a78e05"
       }
     },
     "828785ac63e3ac6b239771a6b71044e4": {
