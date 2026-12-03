@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T09:54:20",
+  "cap_nhat": "2026-12-03T09:56:33",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -45,15 +45,6 @@
       "dich": "tai_lieu"
     },
     {
-      "id": "tvk_capnhat",
-      "ten": "tvk_capnhat",
-      "version": "1.4",
-      "file": "tvk_capnhat-1.4.rbz",
-      "sha256": "786f3eb2be09c97b6f9999122be7cb9f14317b82dbb3b7fea368968d1790d7d8",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.4/tvk_capnhat-1.4.rbz",
-      "tat_ca": true
-    },
-    {
       "id": "sketchup_full_la",
       "ten": "Sketchup Full LA",
       "version": "4.8.9",
@@ -82,6 +73,15 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-2.8/thu_vien_khach-2.8.tvk",
       "can_ma": true,
       "ma_hoa": true
+    },
+    {
+      "id": "tvk_capnhat",
+      "ten": "tvk_capnhat",
+      "version": "1.5",
+      "file": "tvk_capnhat-1.5.rbz",
+      "sha256": "e1d5ef6c3018f0ae930171fe462b3357a683c9e87d286a4957bfbc9c29a41d5e",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.5/tvk_capnhat-1.5.rbz",
+      "tat_ca": true
     }
   ],
   "ma": {},
