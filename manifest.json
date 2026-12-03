@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T12:55:49",
+  "cap_nhat": "2026-12-03T13:18:27",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -62,16 +62,6 @@
       "dich": "la_plugin"
     },
     {
-      "id": "thu_vien_khach",
-      "ten": "ຄັງໂມເດວ SketchUp 2026",
-      "version": "3.0",
-      "file": "thu_vien_khach-3.0.tvk",
-      "sha256": "bf92f2d1ba52ed51cb49b41acf523c5017cf7bb94f063d90ec3ae762f1338cd8",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-3.0/thu_vien_khach-3.0.tvk",
-      "can_ma": true,
-      "ma_hoa": true
-    },
-    {
       "id": "tl_full",
       "ten": "ເອກະສານ Sketchup Full LA",
       "version": "1.1",
@@ -92,6 +82,16 @@
       "can_ma": true,
       "ma_hoa": true,
       "dich": "tai_lieu"
+    },
+    {
+      "id": "thu_vien_khach",
+      "ten": "ຄັງໂມເດວ SketchUp 2026",
+      "version": "3.1",
+      "file": "thu_vien_khach-3.1.tvk",
+      "sha256": "25c3964f506da8db61ec9afc981ddb8d99bc1e4b71d20d5243016883c083cea2",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-3.1/thu_vien_khach-3.1.tvk",
+      "can_ma": true,
+      "ma_hoa": true
     }
   ],
   "ma": {},
