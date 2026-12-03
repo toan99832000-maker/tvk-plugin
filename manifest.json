@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T14:09:54",
+  "cap_nhat": "2026-12-03T14:21:57",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -30,15 +30,6 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_vn-2.8.1/dtd_vn-2.8.1.tvk",
       "can_ma": true,
       "ma_hoa": true
-    },
-    {
-      "id": "tvk_capnhat",
-      "ten": "tvk_capnhat",
-      "version": "1.5",
-      "file": "tvk_capnhat-1.5.rbz",
-      "sha256": "e1d5ef6c3018f0ae930171fe462b3357a683c9e87d286a4957bfbc9c29a41d5e",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.5/tvk_capnhat-1.5.rbz",
-      "tat_ca": true
     },
     {
       "id": "tl_km",
@@ -93,6 +84,15 @@
       "ma_hoa": true,
       "dich": "chay",
       "goc": "SketchUp_CNC_2026_LA_Setup.exe"
+    },
+    {
+      "id": "tvk_capnhat",
+      "ten": "tvk_capnhat",
+      "version": "1.6",
+      "file": "tvk_capnhat-1.6.rbz",
+      "sha256": "a08220be348962a28eabe0fce1dc5ed113bbbfd24ffe57c12739865b74c0103d",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.6/tvk_capnhat-1.6.rbz",
+      "tat_ca": true
     }
   ],
   "ma": {},
@@ -490,9 +490,9 @@
         "tl_full"
       ],
       "k": {
-        "cnc_la": "ff92a07b3ee6cd4cf72678a433d20cf43ce7836bc2ab461dc7b742f6210afe0c",
         "sketchup_full_la": "54b5cf3068cba4aaad7dffce9030093b356e7dfdffd04da66eed0b768a43291f",
-        "tl_full": "acac613e75a9675278ffb7abc83edf20981a1052e735f1d07db3e2bcfe577fce"
+        "tl_full": "acac613e75a9675278ffb7abc83edf20981a1052e735f1d07db3e2bcfe577fce",
+        "cnc_la": "ff92a07b3ee6cd4cf72678a433d20cf43ce7836bc2ab461dc7b742f6210afe0c"
       }
     },
     "abf236cf06332bdd7241f696f9dcd8b2": {
@@ -1303,11 +1303,11 @@
         "tl_km"
       ],
       "k": {
-        "cnc_la": "fd304f1289de486c6e36a093c15bb7c9b139ebb393f1ca52dd122fe5649e5b8c",
         "tl_km": "3cfa1c3bf401b09eb50c1b3b83040251beb23bd2b7eed3c187727a63d79efca7",
         "thu_vien_khach": "9360f7224340ccb64d1d73709ffa5e594cbca7208c76b6fffe17df62202b0111",
         "sketchup_full_la": "b46bd795d56b85627c639672121dd96135a73be662a43b03e7a298b1666d729d",
-        "tl_full": "c3882494e53a617415530d93062a0a6b35c315da160f06e5397a6b9ed452fb09"
+        "tl_full": "c3882494e53a617415530d93062a0a6b35c315da160f06e5397a6b9ed452fb09",
+        "cnc_la": "fd304f1289de486c6e36a093c15bb7c9b139ebb393f1ca52dd122fe5649e5b8c"
       }
     },
     "8123288d79e433baf008e6008d1cc7d5": {
