@@ -1,93 +1,89 @@
 {
-    "cap_nhat":  "2026-12-03T08:53:27",
-    "goi":  [
-                {
-                    "id":  "khoa_hoc_la",
-                    "ten":  "ວິດີໂອແນະນຳ",
-                    "version":  "1.1",
-                    "file":  "khoa_hoc_la-1.1.rbz",
-                    "sha256":  "c8802f8371f50c9af9cbb5f294588a99424e204d4c959bada670156bddf2a380",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/khoa_hoc_la-1.1/khoa_hoc_la-1.1.rbz",
-                    "dich":  "la_goc"
-                },
-                {
-                    "id":  "sketchup_full_la",
-                    "ten":  "Sketchup Full LA",
-                    "version":  "4.8.9",
-                    "file":  "sketchup_full_la-4.8.9.tvk",
-                    "sha256":  "e43b27f31ff6919b14e70d37fc00724c9312b1965ec98bc8833538f5f1997a42",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_full_la-4.8.9/sketchup_full_la-4.8.9.tvk",
-                    "can_ma":  true,
-                    "ma_hoa":  true
-                },
-                {
-                    "id":  "dtd_vn",
-                    "ten":  "Sketchup Full PL LA",
-                    "version":  "2.8.1",
-                    "file":  "dtd_vn-2.8.1.tvk",
-                    "sha256":  "58e62d9c2dfa1e6d7cc478da4a9256b253aa735f8ed4188f8d240cca4c753e6b",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_vn-2.8.1/dtd_vn-2.8.1.tvk",
-                    "can_ma":  true,
-                    "ma_hoa":  true
-                },
-                {
-                    "id":  "thu_vien_khach",
-                    "ten":  "ຄັງໂມເດວ SketchUp 2026",
-                    "version":  "2.8",
-                    "file":  "thu_vien_khach-2.8.tvk",
-                    "sha256":  "782b7aa606907820f27d226a073465c46b8a34dc8935859015f8eb18897927fd",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-2.8/thu_vien_khach-2.8.tvk",
-                    "can_ma":  true,
-                    "ma_hoa":  true
-                },
-                {
-                    "id":  "cnc_la",
-                    "ten":  "ຫຼັກສູດ SketchUp CNC 2026",
-                    "version":  "1.0",
-                    "file":  "cnc_la-1.0.tvk",
-                    "sha256":  "c505e058787eab003e3ab19a6fa9380581813de31e2b908e941486635d3777f5",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_la-1.0/cnc_la-1.0.tvk",
-                    "can_ma":  true,
-                    "ma_hoa":  true,
-                    "dich":  "chay",
-                    "goc":  "SketchUp_CNC_2026_LA_Setup.exe"
-                },
-                {
-                    "id":  "tl_full",
-                    "ten":  "ເອກະສານ Sketchup Full LA",
-                    "version":  "1.0",
-                    "file":  "tl_full-1.0.tvk",
-                    "sha256":  "6dbb1dd66030f89b5447dd9d769f29ccbf5e4952a511fb969d305af7004d5dd6",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_full-1.0/tl_full-1.0.tvk",
-                    "can_ma":  true,
-                    "ma_hoa":  true,
-                    "dich":  "tai_lieu"
-                },
-                {
-                    "id":  "tl_pl",
-                    "ten":  "ເອກະສານ Sketchup Full PL",
-                    "version":  "1.0",
-                    "file":  "tl_pl-1.0.tvk",
-                    "sha256":  "885504df3597cb5dcc9fa83138d0df9f9d5187153e62ad7ae9646b2fb4ae288f",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_pl-1.0/tl_pl-1.0.tvk",
-                    "can_ma":  true,
-                    "ma_hoa":  true,
-                    "dich":  "tai_lieu"
-                },
-                {
-                    "id":  "tvk_capnhat",
-                    "ten":  "tvk_capnhat",
-                    "version":  "1.4",
-                    "file":  "tvk_capnhat-1.4.rbz",
-                    "sha256":  "786f3eb2be09c97b6f9999122be7cb9f14317b82dbb3b7fea368968d1790d7d8",
-                    "url":  "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.4/tvk_capnhat-1.4.rbz",
-                    "tat_ca":  true
-                }
-            ],
-    "ma":  {
-
-           },
-    "don":  {
-
-            }
+  "cap_nhat": "2026-12-03T08:54:13",
+  "goi": [
+    {
+      "id": "khoa_hoc_la",
+      "ten": "ວິດີໂອແນະນຳ",
+      "version": "1.1",
+      "file": "khoa_hoc_la-1.1.rbz",
+      "sha256": "c8802f8371f50c9af9cbb5f294588a99424e204d4c959bada670156bddf2a380",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/khoa_hoc_la-1.1/khoa_hoc_la-1.1.rbz",
+      "dich": "la_goc"
+    },
+    {
+      "id": "cnc_la",
+      "ten": "ຫຼັກສູດ SketchUp CNC 2026",
+      "version": "1.0",
+      "file": "cnc_la-1.0.tvk",
+      "sha256": "c505e058787eab003e3ab19a6fa9380581813de31e2b908e941486635d3777f5",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_la-1.0/cnc_la-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "chay",
+      "goc": "SketchUp_CNC_2026_LA_Setup.exe"
+    },
+    {
+      "id": "tl_full",
+      "ten": "ເອກະສານ Sketchup Full LA",
+      "version": "1.0",
+      "file": "tl_full-1.0.tvk",
+      "sha256": "6dbb1dd66030f89b5447dd9d769f29ccbf5e4952a511fb969d305af7004d5dd6",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_full-1.0/tl_full-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
+    },
+    {
+      "id": "tl_pl",
+      "ten": "ເອກະສານ Sketchup Full PL",
+      "version": "1.0",
+      "file": "tl_pl-1.0.tvk",
+      "sha256": "885504df3597cb5dcc9fa83138d0df9f9d5187153e62ad7ae9646b2fb4ae288f",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_pl-1.0/tl_pl-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
+    },
+    {
+      "id": "tvk_capnhat",
+      "ten": "tvk_capnhat",
+      "version": "1.4",
+      "file": "tvk_capnhat-1.4.rbz",
+      "sha256": "786f3eb2be09c97b6f9999122be7cb9f14317b82dbb3b7fea368968d1790d7d8",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.4/tvk_capnhat-1.4.rbz",
+      "tat_ca": true
+    },
+    {
+      "id": "sketchup_full_la",
+      "ten": "Sketchup Full LA",
+      "version": "4.8.9",
+      "file": "sketchup_full_la-4.8.9.tvk",
+      "sha256": "fec162908784bfd5ca67db89bf74d6fdbc5ebf92bd0f400659da4178f791a0e4",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_full_la-4.8.9/sketchup_full_la-4.8.9.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "dtd_vn",
+      "ten": "Sketchup Full PL LA",
+      "version": "2.8.1",
+      "file": "dtd_vn-2.8.1.tvk",
+      "sha256": "bdf321c35f1c3e5d6e296893dd49288071de0fa481fc7b17adeba045220347b6",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_vn-2.8.1/dtd_vn-2.8.1.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "thu_vien_khach",
+      "ten": "ຄັງໂມເດວ SketchUp 2026",
+      "version": "2.8",
+      "file": "thu_vien_khach-2.8.tvk",
+      "sha256": "4cd905eedc42cc8690535801e6cee44dd275de8bfc087179d9a6c6ce6c511866",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-2.8/thu_vien_khach-2.8.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    }
+  ],
+  "ma": {},
+  "don": {}
 }
