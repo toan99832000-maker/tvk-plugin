@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T13:57:04",
+  "cap_nhat": "2026-12-03T14:09:54",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -9,18 +9,6 @@
       "sha256": "c8802f8371f50c9af9cbb5f294588a99424e204d4c959bada670156bddf2a380",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/khoa_hoc_la-1.1/khoa_hoc_la-1.1.rbz",
       "dich": "la_goc"
-    },
-    {
-      "id": "cnc_la",
-      "ten": "ຫຼັກສູດ SketchUp CNC 2026",
-      "version": "1.0",
-      "file": "cnc_la-1.0.tvk",
-      "sha256": "c505e058787eab003e3ab19a6fa9380581813de31e2b908e941486635d3777f5",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_la-1.0/cnc_la-1.0.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "dich": "chay",
-      "goc": "SketchUp_CNC_2026_LA_Setup.exe"
     },
     {
       "id": "tl_pl",
@@ -93,6 +81,18 @@
       "can_ma": true,
       "ma_hoa": true,
       "dich": "tai_lieu"
+    },
+    {
+      "id": "cnc_la",
+      "ten": "ຫຼັກສູດ SketchUp CNC 2026",
+      "version": "1.1",
+      "file": "cnc_la-1.1.tvk",
+      "sha256": "e5a764049bc6bb8bb851cae41c50ac19bddab647838fd8ae885a5a65619ccc53",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_la-1.1/cnc_la-1.1.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "chay",
+      "goc": "SketchUp_CNC_2026_LA_Setup.exe"
     }
   ],
   "ma": {},
