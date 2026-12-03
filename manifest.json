@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T13:18:27",
+  "cap_nhat": "2026-12-03T13:25:03",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -212,9 +212,9 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "4e2acc829a750756d5a0cf29477428c4fe981d166fcef6f12e37cd39343c52c8",
         "tl_full": "0952e4f611762567931f31b69d0100b063b504ab31fe691cf6f36b2e6ee3376e",
-        "tl_km": "decf5a1dd1d0f64cf058972034f17480082a9fb5c3a2fcd72fa996eecb6387c0"
+        "tl_km": "decf5a1dd1d0f64cf058972034f17480082a9fb5c3a2fcd72fa996eecb6387c0",
+        "thu_vien_khach": "4e2acc829a750756d5a0cf29477428c4fe981d166fcef6f12e37cd39343c52c8"
       }
     },
     "02410a645e230226179cb240f506314c": {
@@ -1088,8 +1088,8 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "be29f234492ba9248923badd6a9f30984c8dfbad291c9baa49ffb861b277aba2",
-        "tl_km": "19b5b229f597550e49d6463b554e620b6a8999b4aae69ab0f27cd91d26007d4e"
+        "tl_km": "19b5b229f597550e49d6463b554e620b6a8999b4aae69ab0f27cd91d26007d4e",
+        "thu_vien_khach": "be29f234492ba9248923badd6a9f30984c8dfbad291c9baa49ffb861b277aba2"
       }
     },
     "f7bd44639ca569962dcfca0d674f19be": {
@@ -1098,8 +1098,8 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "1c01cfe2e3329e8eb15aa040e185de3f349059d420809a7d256b0dc2990197a8",
-        "tl_km": "54d7fc9c6398e8adeaddf1294bc0eaff683b0ce03e5e1f42b43d1863aa7545ef"
+        "tl_km": "54d7fc9c6398e8adeaddf1294bc0eaff683b0ce03e5e1f42b43d1863aa7545ef",
+        "thu_vien_khach": "1c01cfe2e3329e8eb15aa040e185de3f349059d420809a7d256b0dc2990197a8"
       }
     },
     "1eb1707d63719ed9599fc63a680b52b7": {
@@ -1108,8 +1108,8 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "c20ae3bbb0215242d1de80156a075555754cd0cfe415588c5b32809b2f3b87e8",
-        "tl_km": "42daaa43ccb286678ec5a5776168e5237fc958a9181ea07d08d44fe38ce60475"
+        "tl_km": "42daaa43ccb286678ec5a5776168e5237fc958a9181ea07d08d44fe38ce60475",
+        "thu_vien_khach": "c20ae3bbb0215242d1de80156a075555754cd0cfe415588c5b32809b2f3b87e8"
       }
     },
     "2162f8451220e07f2e517af8a21a448c": {
@@ -1118,8 +1118,8 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "45754d66c013205aad54b277ca6f8d3b4c1fa0e4e6aca6e74a599096fe951ff5",
-        "tl_km": "513085df2ec966f21810570b4bf63ce8add9ca0ed9251cc08a89c4b77ade720d"
+        "tl_km": "513085df2ec966f21810570b4bf63ce8add9ca0ed9251cc08a89c4b77ade720d",
+        "thu_vien_khach": "45754d66c013205aad54b277ca6f8d3b4c1fa0e4e6aca6e74a599096fe951ff5"
       }
     },
     "d8221d6410ae34848344f9189e721ee5": {
@@ -1128,8 +1128,8 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "e00f37886a52a4b50d2810949d03df5c6ba80d36ab41f3a6785443eced610f8b",
-        "tl_km": "564f8b07cea56ae9b16978030bdcfe2a634558dc6b4f0e46c53cb3770f98184e"
+        "tl_km": "564f8b07cea56ae9b16978030bdcfe2a634558dc6b4f0e46c53cb3770f98184e",
+        "thu_vien_khach": "e00f37886a52a4b50d2810949d03df5c6ba80d36ab41f3a6785443eced610f8b"
       }
     },
     "59af196db6bd6ef2fadbbc51da86dc95": {
@@ -1138,8 +1138,8 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "f40376628f1ea03e996af416add1b174b7ff2ade79078b06f9d01d47fbc77c48",
-        "tl_km": "c567792b0746fc9d0bef4ced2bc43aa3b21fa39717902aa21bc648e4052a6176"
+        "tl_km": "c567792b0746fc9d0bef4ced2bc43aa3b21fa39717902aa21bc648e4052a6176",
+        "thu_vien_khach": "f40376628f1ea03e996af416add1b174b7ff2ade79078b06f9d01d47fbc77c48"
       }
     },
     "d6c7afcf95b187f478e1faff489d0e81": {
@@ -1148,8 +1148,8 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "24bf4d1f346d0cdeb899d58f6ced02bea1c9f61f308373dfeefcb1d37756e6d1",
-        "tl_km": "b052160b0b068f41f760a3cdcfe6c1916463439397278c42496060286a5ec055"
+        "tl_km": "b052160b0b068f41f760a3cdcfe6c1916463439397278c42496060286a5ec055",
+        "thu_vien_khach": "24bf4d1f346d0cdeb899d58f6ced02bea1c9f61f308373dfeefcb1d37756e6d1"
       }
     },
     "dfa91a3814d08e960ac7b50d3b57e0e4": {
@@ -1158,8 +1158,8 @@
         "tl_km"
       ],
       "k": {
-        "thu_vien_khach": "c349bb0f0430ccff08cc2231bab5bb94ff7bcbfd17397b43c21b13043c535a5a",
-        "tl_km": "43d4441d46f4fd7cd099cc9227a8ea2ebdc71e60465e5fdd86d495d1bb41db14"
+        "tl_km": "43d4441d46f4fd7cd099cc9227a8ea2ebdc71e60465e5fdd86d495d1bb41db14",
+        "thu_vien_khach": "c349bb0f0430ccff08cc2231bab5bb94ff7bcbfd17397b43c21b13043c535a5a"
       }
     },
     "9248d61a2da57b20517d265f47ad107b": {
@@ -1223,6 +1223,23 @@
       ],
       "k": {
         "tl_full": "758c692a1b982252ada51b41cab866c5859187c462a0a57bfd22bdd703a020a0"
+      }
+    },
+    "5a256bd874ef5a6b1b5759cef5dc9e4e": {
+      "q": [
+        "la_cua",
+        "la_nt",
+        "la_tran",
+        "la_tv",
+        "sketchup_full_la",
+        "thu_vien_khach",
+        "tl_full",
+        "tl_km"
+      ],
+      "k": {
+        "tl_full": "c3882494e53a617415530d93062a0a6b35c315da160f06e5397a6b9ed452fb09",
+        "tl_km": "3cfa1c3bf401b09eb50c1b3b83040251beb23bd2b7eed3c187727a63d79efca7",
+        "thu_vien_khach": "9360f7224340ccb64d1d73709ffa5e594cbca7208c76b6fffe17df62202b0111"
       }
     }
   }
