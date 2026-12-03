@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T14:21:57",
+  "cap_nhat": "2026-12-03T14:56:19",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -97,20 +97,6 @@
   ],
   "ma": {},
   "don": {
-    "ba0be11408bba63453a0c33065bb7141": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "e4583401111b273f09e7a1d28ecc11a89b9e12d9fb5233ca892e5bcd7adcdeb4",
-        "tl_full": "634eb953dee8da7cd373fc354fda71e7042d650c4c00c83c76b96df34385a4d4"
-      }
-    },
     "75baaac07bce7455f8f6e9fda1d86de2": {
       "q": [
         "la_cua",
@@ -123,108 +109,6 @@
       "k": {
         "sketchup_full_la": "23323060e8b9e36fb3031ce17f9dbee1b15fbe0d646954f703cde25e012376b5",
         "tl_full": "1b41ffa118a9b3509f6e02e7184753de584f40acc7851f176834103d4f152de1"
-      }
-    },
-    "92ee7874f62bf6d0683914a048a7c566": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "01e1e9fe12ddcf3d9ac94a3995176c2133d806acf133be91b058ba311723121c",
-        "tl_full": "fe8bd16246e099b16286848576bb44edcaaac5a1c62cb53abe18f83d1312d442"
-      }
-    },
-    "13af5c6e7e3c226225d3a43f026f3d39": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "c407c58d7f48672e5253722d5442e7ae88754de411d36a43778dc0a9b2226f93",
-        "tl_full": "b3cdff8cb9078db954d8831f46d140b664473de6693e36d31957226c7ffdabe5"
-      }
-    },
-    "623f4c88f881bef012d4863cbf39cbb9": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "c4b52afe13a054699075fbc6652f89b011219fb2548db423379807bcbfeaf18c",
-        "tl_full": "6602228a7061184b3b89c270567f5b1daef8afcc28a1f43f3390e61c9fcd6f10"
-      }
-    },
-    "6fd5644b2cf26df1d5d8b481c5088d18": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "3327ae6f1f4a6a54f315d12540117123602a72d10a424f28058753fa95a1d117",
-        "tl_full": "78f7f83bed4b1aa44a3f64a6795b4722973c79939121885b73dbd41ce29d653a"
-      }
-    },
-    "fb662a53154e4c5ed6fbc27688498bac": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "809048dfae42b140f0c53fb2ba9076124c012fb3251e9d43a21c74a5526145de",
-        "tl_full": "4a5dae2d3feddf752ceaca9f3f52c2db113c6c007688a1f1be430fea70b1a2e3"
-      }
-    },
-    "94984829cc7f808bc1269f0179630254": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "888e7f2e33cdcac3489792b3c0217a9a097e29d86de082be368968580718fed4",
-        "tl_full": "8ed094e4e80b9fbc588b0673b73462fb54a28a7aafbc8e7607bdbfb5e2758ed5"
-      }
-    },
-    "668087a0e708a7d9688e5a5d17f7627b": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "thu_vien_khach",
-        "tl_full",
-        "tl_km"
-      ],
-      "k": {
-        "tl_km": "decf5a1dd1d0f64cf058972034f17480082a9fb5c3a2fcd72fa996eecb6387c0",
-        "thu_vien_khach": "4e2acc829a750756d5a0cf29477428c4fe981d166fcef6f12e37cd39343c52c8",
-        "sketchup_full_la": "e08c4e4c6d386a85a5fd6ce80a046a0fa2c53916194e3b87c394458b2993caac",
-        "tl_full": "0952e4f611762567931f31b69d0100b063b504ab31fe691cf6f36b2e6ee3376e"
       }
     },
     "02410a645e230226179cb240f506314c": {
@@ -255,62 +139,6 @@
         "tl_full": "1990ab123af9741f01860673d0cb34d106eb824e90ba094f4228858845d46f3e"
       }
     },
-    "fe5865f52140b13e86e435b17307bac7": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "8b0a0e57177618ea3c6b4eab6ef09ab445afb0e37255283dfb405f237d42bfa3",
-        "tl_full": "bd1d23d913ddfc64801d176a3e5fcc0a0114cbd5afb03ddf0a44c975697811a5"
-      }
-    },
-    "994195df871300b2feb4ff2481df7070": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "69101c49c5f827e819873320dbd485a074e0f3b99d4544a9ed549fce18e15ff3",
-        "tl_full": "b9a1fbe3078b9187d7aac2633f648c6229cc05e747d14669d9496014a09fbaeb"
-      }
-    },
-    "e04b355da0af50b15dfa4b8bc047b389": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "b9900910b61ddcc5860307a02626d15189fde820146e579d88411ffd9c6a5c1d",
-        "tl_full": "d3e5bff4b72f76b840d2945d8761aab4b626b471c712bab18cf316643a59c614"
-      }
-    },
-    "b4a544d9a13b300a697b72296f85fe76": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "00c048309e3c325f9e41e66e21f455b692c7005b3b52ee931d733983ad26c261",
-        "tl_full": "c855a32de5f09cb9dc8bc3f9257d202e87b03311d604dfd09e4c22a4af82ddac"
-      }
-    },
     "9a8bc6fca9747502ce67e50852db7631": {
       "q": [
         "la_cua",
@@ -323,20 +151,6 @@
       "k": {
         "sketchup_full_la": "6b9849bb95c9bfeb56f39a100c57ff84d88c9697b60905176aff3d212792a3fb",
         "tl_full": "95c56eeceb568863e426c78f1a12d266510206bb08ce9e0dd118170b2a2795b3"
-      }
-    },
-    "a501e9f7166963eef1d829ae74d45ace": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "sketchup_full_la": "73c6669bea652028d0d7cf6aa5bdb68bfdfe87e6190dd6ebca78099ee2e558cc",
-        "tl_full": "ab0953129b8f398d1d0ca221adb16a12cdfb8f2a7285accc2bb6c67da9d70aac"
       }
     },
     "28a4c57790a6c46fbf7d58ba4e19c317": {
