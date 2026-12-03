@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T13:43:19",
+  "cap_nhat": "2026-12-03T13:50:44",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -53,17 +53,6 @@
       "tat_ca": true
     },
     {
-      "id": "tl_full",
-      "ten": "ເອກະສານ Sketchup Full LA",
-      "version": "1.1",
-      "file": "tl_full-1.1.tvk",
-      "sha256": "d7966f147bb118da5ad7a1758090e9f013e55ed56dbf452bcc263225f5425965",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_full-1.1/tl_full-1.1.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "dich": "tai_lieu"
-    },
-    {
       "id": "tl_km",
       "ten": "ເອກະສານ ຄັງໂມເດວ 2026",
       "version": "1.0",
@@ -93,6 +82,17 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_full_la-4.9.0/sketchup_full_la-4.9.0.tvk",
       "can_ma": true,
       "ma_hoa": true
+    },
+    {
+      "id": "tl_full",
+      "ten": "ເອກະສານ Sketchup Full LA",
+      "version": "1.2",
+      "file": "tl_full-1.2.tvk",
+      "sha256": "eb83b0040c9e741731486921380c6b8888c1b40cf833c0b69c1b2838dbe09b42",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_full-1.2/tl_full-1.2.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
     }
   ],
   "ma": {},
