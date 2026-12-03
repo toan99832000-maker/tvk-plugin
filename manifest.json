@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T09:48:13",
+  "cap_nhat": "2026-12-03T09:54:20",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -1239,47 +1239,6 @@
       "k": {
         "tl_full": "9b97a0b376da1eca0424923120948256d1464c48a32d0c0aa50331eb16a8540c",
         "sketchup_full_la": "4051ecd88dec44f6978885f26ad0dcb1eb3faf5614315d760e4ed56097cfca84"
-      }
-    },
-    "8329155d54f27db85ddaaa5c11f736bd": {
-      "q": [
-        "la_cua",
-        "la_nt",
-        "la_tran",
-        "la_tv",
-        "sketchup_full_la",
-        "tl_full"
-      ],
-      "k": {
-        "tl_full": "39c57f9f8d824091e1f21fbae43732d7c8549d85934638124dd0224cbc708c04",
-        "sketchup_full_la": "3aa41ed5ab1466ee698f8a8a9f35c61d1b73aa0fd1e4220c1fc26e1d1817aa79"
-      }
-    },
-    "e2149c755eacd7b4871a0b13ac53312d": {
-      "q": [
-        "thu_vien_khach"
-      ],
-      "k": {
-        "thu_vien_khach": "807e40c58f427a06a0ecec82f1a603e4c2f24c3486830ef5c25035386643b091"
-      }
-    },
-    "827840e52d59f01e2fcdf2213d485048": {
-      "q": [
-        "dtd_vn",
-        "la_pl",
-        "tl_pl"
-      ],
-      "k": {
-        "tl_pl": "303e4010fc664dc2698fefa0015c9ad012a941b8ea6fe941f1d168a45c0dcef0",
-        "dtd_vn": "e424a38b0adbf96d03d9e939ad815d69b06309c583cc79ee27402aa66859b85a"
-      }
-    },
-    "4d4b844540eb7ea1f1f800aa5c786b4b": {
-      "q": [
-        "cnc_la"
-      ],
-      "k": {
-        "cnc_la": "5b5ea5547e0d6899c6b8a9634ad0d7b0c0f9b74538268df146f2ff708f35d054"
       }
     }
   }
