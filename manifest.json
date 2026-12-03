@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T14:56:19",
+  "cap_nhat": "2026-12-03T17:51:51",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -11,17 +11,6 @@
       "dich": "la_goc"
     },
     {
-      "id": "tl_pl",
-      "ten": "ເອກະສານ Sketchup Full PL",
-      "version": "1.0",
-      "file": "tl_pl-1.0.tvk",
-      "sha256": "885504df3597cb5dcc9fa83138d0df9f9d5187153e62ad7ae9646b2fb4ae288f",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_pl-1.0/tl_pl-1.0.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "dich": "tai_lieu"
-    },
-    {
       "id": "dtd_vn",
       "ten": "Sketchup Full PL LA",
       "version": "2.8.1",
@@ -30,17 +19,6 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_vn-2.8.1/dtd_vn-2.8.1.tvk",
       "can_ma": true,
       "ma_hoa": true
-    },
-    {
-      "id": "tl_km",
-      "ten": "ເອກະສານ ຄັງໂມເດວ 2026",
-      "version": "1.0",
-      "file": "tl_km-1.0.tvk",
-      "sha256": "8155d3c31d02dfd82857fca7efe0ec3ea70a4d59eaab2cc632dd3ca626bae80b",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_km-1.0/tl_km-1.0.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "dich": "tai_lieu"
     },
     {
       "id": "thu_vien_khach",
@@ -63,17 +41,6 @@
       "ma_hoa": true
     },
     {
-      "id": "tl_full",
-      "ten": "ເອກະສານ Sketchup Full LA",
-      "version": "1.2",
-      "file": "tl_full-1.2.tvk",
-      "sha256": "eb83b0040c9e741731486921380c6b8888c1b40cf833c0b69c1b2838dbe09b42",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_full-1.2/tl_full-1.2.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "dich": "tai_lieu"
-    },
-    {
       "id": "cnc_la",
       "ten": "ຫຼັກສູດ SketchUp CNC 2026",
       "version": "1.1",
@@ -93,6 +60,50 @@
       "sha256": "a08220be348962a28eabe0fce1dc5ed113bbbfd24ffe57c12739865b74c0103d",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.6/tvk_capnhat-1.6.rbz",
       "tat_ca": true
+    },
+    {
+      "id": "tl_full",
+      "ten": "ເອກະສານ Sketchup Full LA",
+      "version": "1.3",
+      "file": "tl_full-1.3.tvk",
+      "sha256": "497bbdc1fee287a54c4d3aca816aefc4bb86ba4a9b4d2b5a4ab43369928dd6a8",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_full-1.3/tl_full-1.3.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
+    },
+    {
+      "id": "tl_km",
+      "ten": "ເອກະສານ ຄັງໂມເດວ 2026",
+      "version": "1.1",
+      "file": "tl_km-1.1.tvk",
+      "sha256": "3742b14137eec1b23367429625a4a0813d2e60182d3258d06171745207a880d6",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_km-1.1/tl_km-1.1.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
+    },
+    {
+      "id": "tl_pl",
+      "ten": "ເອກະສານ Sketchup Full PL",
+      "version": "1.1",
+      "file": "tl_pl-1.1.tvk",
+      "sha256": "3c5e4b1eb1f3883df1e33ff0c264b4e08ad6578bf979f5e46a85bf1ee32b7768",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_pl-1.1/tl_pl-1.1.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
+    },
+    {
+      "id": "tl_cnc",
+      "ten": "ເອກະສານ ຫຼັກສູດ SketchUp CNC 2026",
+      "version": "1.0",
+      "file": "tl_cnc-1.0.tvk",
+      "sha256": "194056c27135a2d3edf8081fde4da6e00e7c7c2fe36f30d27a0d714b04eefb1a",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_cnc-1.0/tl_cnc-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
     }
   ],
   "ma": {},
@@ -301,12 +312,14 @@
         "la_tran",
         "la_tv",
         "sketchup_full_la",
+        "tl_cnc",
         "tl_full"
       ],
       "k": {
         "sketchup_full_la": "54b5cf3068cba4aaad7dffce9030093b356e7dfdffd04da66eed0b768a43291f",
+        "cnc_la": "ff92a07b3ee6cd4cf72678a433d20cf43ce7836bc2ab461dc7b742f6210afe0c",
         "tl_full": "acac613e75a9675278ffb7abc83edf20981a1052e735f1d07db3e2bcfe577fce",
-        "cnc_la": "ff92a07b3ee6cd4cf72678a433d20cf43ce7836bc2ab461dc7b742f6210afe0c"
+        "tl_cnc": "0cef78ce611b8ffc53af104316afe1b597ed96fbd8c7f673bf1d0181c858dfc1"
       }
     },
     "abf236cf06332bdd7241f696f9dcd8b2": {
@@ -638,8 +651,8 @@
         "tl_pl"
       ],
       "k": {
-        "tl_pl": "d8cb0c8bac84df2ff6b512279921bf5d76eda90494e1e97dce5bb6cee55946dd",
-        "dtd_vn": "6350f577e7cf9e68961891be070bd2796f65530d060fde05a61a2814f7b5a5a0"
+        "dtd_vn": "6350f577e7cf9e68961891be070bd2796f65530d060fde05a61a2814f7b5a5a0",
+        "tl_pl": "d8cb0c8bac84df2ff6b512279921bf5d76eda90494e1e97dce5bb6cee55946dd"
       }
     },
     "8f93e60f3b597f936e668cc326eb2af4": {
@@ -742,106 +755,132 @@
     },
     "5f5e5de22e0f1949ec39ff6f293ca26b": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "f5bcbce076bd76d8fd23e29aed19867704d60fe625899e8603312709dd844cb6"
+        "cnc_la": "f5bcbce076bd76d8fd23e29aed19867704d60fe625899e8603312709dd844cb6",
+        "tl_cnc": "be0ee1b86d78f207c5e7f4836fbd45b486ac5c37adb287dba7abe2a29f34a6d5"
       }
     },
     "cba474d633c03985a678c375f2139cbd": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "cda0180601a5bd38e7883cbf398de88fe9c423d1c77777e2d69e21899a07c7a7"
+        "cnc_la": "cda0180601a5bd38e7883cbf398de88fe9c423d1c77777e2d69e21899a07c7a7",
+        "tl_cnc": "e55b75eb240f567655bdfedf0394732fabd0a92a3d5938c2004f99faaca090bc"
       }
     },
     "6468fa3b212f2b15fd66ef53acfaf82e": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "141f166c6a456fad5788203fd68f67a7ffc7a6e0d62bb631343118844d60c29c"
+        "cnc_la": "141f166c6a456fad5788203fd68f67a7ffc7a6e0d62bb631343118844d60c29c",
+        "tl_cnc": "7dc9fda06bd22351d7bd17462fb2d9def1dfe4ae69b615b933e82ab76418140d"
       }
     },
     "08d47f905c922270bdfdbecb93876c36": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "15c919f1712776c1ffdddbc340e3d8f493959df24e15e03b7bfacc72bc715d0f"
+        "cnc_la": "15c919f1712776c1ffdddbc340e3d8f493959df24e15e03b7bfacc72bc715d0f",
+        "tl_cnc": "ae2d8971da5518edc5b4f0c2974d5d79c647d868b86971a172cf8f174d036615"
       }
     },
     "794f2ae6e6825e9cf507b6b3dd814193": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "9cedef02f2ec448bc8a70e0574501e71b2bfb70e3786f38c8448f0369dc2c5c4"
+        "cnc_la": "9cedef02f2ec448bc8a70e0574501e71b2bfb70e3786f38c8448f0369dc2c5c4",
+        "tl_cnc": "70a804863dd50abb979485f14a72c864e7807fc46e403e561a1e12d2fbf04ae0"
       }
     },
     "473d04e04ce74571da2e8898bed6c95c": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "d788b5040334056a3d16c508b0908e60d2dcc9952e92ad920f25b9793ae7040c"
+        "cnc_la": "d788b5040334056a3d16c508b0908e60d2dcc9952e92ad920f25b9793ae7040c",
+        "tl_cnc": "6e00764405992a11fce60967d1a1a45f4f7da1a3075b5feca7a9ec4957a779d3"
       }
     },
     "fad377993b6939735304e02648596133": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "8e3a7302d25d9eb7d22fc74346138b008d7f56e24345d2c8425ae5824b8b2fec"
+        "cnc_la": "8e3a7302d25d9eb7d22fc74346138b008d7f56e24345d2c8425ae5824b8b2fec",
+        "tl_cnc": "828106ca4443d13077fe41562963400cacbeaea1b5e99ea39fac57fa334469fd"
       }
     },
     "409530091d669cced116fd9728ad1d9c": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "183ba7e4a4b69a1ced0c945952ba7398777d5cc04cf97fcc3173496dc9efabb2"
+        "cnc_la": "183ba7e4a4b69a1ced0c945952ba7398777d5cc04cf97fcc3173496dc9efabb2",
+        "tl_cnc": "7de2722738f91b12768a1df892c05ebabaea071b508fd395e17fca1a684a8b86"
       }
     },
     "ac160578cc5e5eb333e92fe24a168f08": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "272e46516cde21888dcef61e6ec2a4c4763983b5fd88b0a40e1725bda2f38282"
+        "cnc_la": "272e46516cde21888dcef61e6ec2a4c4763983b5fd88b0a40e1725bda2f38282",
+        "tl_cnc": "34fdd05bb675eb864a7fd781254dfd94f7b50e36e045b23ab30710ed65e601fa"
       }
     },
     "2a109a03c6cba0ca6d4b096f1d8eeff9": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "73ae00609f83b3eb2916fda2d1e46548d62ace4f10fd02e344b67e7850a77493"
+        "cnc_la": "73ae00609f83b3eb2916fda2d1e46548d62ace4f10fd02e344b67e7850a77493",
+        "tl_cnc": "8505fc6f19bb835dc5cb0bdb710158f197f623d5629d33f7eea7dd22c5f7b619"
       }
     },
     "795c83f329a6361870a10dbe69eb3432": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "0741498fc2029275ebbe471d3010a6e3d972f87792ae738025d31840b1037969"
+        "cnc_la": "0741498fc2029275ebbe471d3010a6e3d972f87792ae738025d31840b1037969",
+        "tl_cnc": "8ae81417bd6f2712a413cdd4d7e0e263cede9aa7de49631051d6a011260c6518"
       }
     },
     "6c7cfadb8405fc72f0bd4854e531e0a2": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "62240e65de33e9a2fab0616b51c3216ce76425c4ca13e995be57704916094eca"
+        "cnc_la": "62240e65de33e9a2fab0616b51c3216ce76425c4ca13e995be57704916094eca",
+        "tl_cnc": "b9083a5772b8de73a26a89af0769df2b21b57b21127cae1602b0af921b390981"
       }
     },
     "3caefc3ac63b93c00833a543f29a1266": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "8460b1b27003c2230e6c107f4b4b92a1a14e9c5b4d1997f668eb36cb2634d8dd"
+        "cnc_la": "8460b1b27003c2230e6c107f4b4b92a1a14e9c5b4d1997f668eb36cb2634d8dd",
+        "tl_cnc": "f81e55331aa599b9f9bc452afc80ba84a4fb68ead97b5821de83f10798d39b96"
       }
     },
     "142a785812f26827fc890926eebebba8": {
@@ -874,10 +913,12 @@
     },
     "5002e30029c11ea7007b085c1fe9b78e": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "a883dda9768acd4ed5370f24f5ffb002af20f5c0d10586a2410f29bf2aff2282"
+        "cnc_la": "a883dda9768acd4ed5370f24f5ffb002af20f5c0d10586a2410f29bf2aff2282",
+        "tl_cnc": "4ab4dc10bd7b7e347d6e415777d5cd0aac51525ff05a5c62019eb4c90285843d"
       }
     },
     "6f9577bbc47c9f2294a3968a39a891b3": {
@@ -896,66 +937,82 @@
     },
     "bebe400c647def0b90183627f41c7e9a": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "4b47a23509bfdc72a07089ea317accb1cc93f7b46bd40a582068625bf1db2c11"
+        "cnc_la": "4b47a23509bfdc72a07089ea317accb1cc93f7b46bd40a582068625bf1db2c11",
+        "tl_cnc": "3da5e565d76927479048eeb2fc135287573863ab7e92b0007132368245616c9c"
       }
     },
     "8a6b0f805bc0ded42d145fe3d0f122fa": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "9f05e71d372e1d2ae62f9510913392f8cfa8cf411b5910b8b99f32a7deae380a"
+        "cnc_la": "9f05e71d372e1d2ae62f9510913392f8cfa8cf411b5910b8b99f32a7deae380a",
+        "tl_cnc": "a8f128909a9a8cee683fe2ae66d5f5f22f8b38f4fc13cfae3ee2e891d5a341ab"
       }
     },
     "dc1e6e87ff8d1688b66d62688ad4cb33": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "824a7bacfb7f3b065c63cd73fe61ee13ee4c81832caa5ecd0e6a83c518afb827"
+        "cnc_la": "824a7bacfb7f3b065c63cd73fe61ee13ee4c81832caa5ecd0e6a83c518afb827",
+        "tl_cnc": "8cddfbb7c90224238fdbbf9322f86ee58b2d8d888ab2f38d066e0c62ff4ff6ce"
       }
     },
     "60a6172d469b4a0747e382542d43af22": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "17de9ca2591da76e53eab0fe5cf14daf88154767d7258619aea63eae11114e04"
+        "cnc_la": "17de9ca2591da76e53eab0fe5cf14daf88154767d7258619aea63eae11114e04",
+        "tl_cnc": "cc77404d720f153bd60f56861e6fb4afc0ee18cf2e632b82aca7e32104878e67"
       }
     },
     "2e5bc68b138dd66c42ebd70076b038cd": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "4dd26e282e1e1163b82b39079c26244c7666445045032c14e2efe47e78df0601"
+        "cnc_la": "4dd26e282e1e1163b82b39079c26244c7666445045032c14e2efe47e78df0601",
+        "tl_cnc": "0652b8b3996692ebc6114cb89f82d5261fa5b47adeafaea9e4e49f230c09cfa4"
       }
     },
     "81f5e58adda0a9bd84d5a7ed4eda3055": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "5ae58591937110835299c3151a72ff49445961bb25a98d60120f170ef7ad8892"
+        "cnc_la": "5ae58591937110835299c3151a72ff49445961bb25a98d60120f170ef7ad8892",
+        "tl_cnc": "2c58f87b79483eeda587cc6bd4ffcd462b549437516e3c8faad3caa419c86787"
       }
     },
     "778e127d6971fda42cc205b0af710ffd": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "ef183dbd40d7ba2cca18af324613b0a141e4b4a207d40b3235b5ed0ffc72f91e"
+        "cnc_la": "ef183dbd40d7ba2cca18af324613b0a141e4b4a207d40b3235b5ed0ffc72f91e",
+        "tl_cnc": "1d44bf165aba4d5c6bb2bcd3bb2c34ddc6f9b41e10489f151299eedf8a913493"
       }
     },
     "70b1a8150d7c1af52fbd2d2fd710b906": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "8697e761a5391e949965f083b6dfd9d861ffb611659029ec67155ce89f4ddb25"
+        "cnc_la": "8697e761a5391e949965f083b6dfd9d861ffb611659029ec67155ce89f4ddb25",
+        "tl_cnc": "ecc4a0f1e8b243b931f7720f7ba8c9c9393bf16c5c70b56c8ccb5de1bb0b1eb1"
       }
     },
     "d79471eef0996bff06559ea4abaed7f7": {
@@ -964,8 +1021,8 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "19b5b229f597550e49d6463b554e620b6a8999b4aae69ab0f27cd91d26007d4e",
-        "thu_vien_khach": "be29f234492ba9248923badd6a9f30984c8dfbad291c9baa49ffb861b277aba2"
+        "thu_vien_khach": "be29f234492ba9248923badd6a9f30984c8dfbad291c9baa49ffb861b277aba2",
+        "tl_km": "19b5b229f597550e49d6463b554e620b6a8999b4aae69ab0f27cd91d26007d4e"
       }
     },
     "f7bd44639ca569962dcfca0d674f19be": {
@@ -974,8 +1031,8 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "54d7fc9c6398e8adeaddf1294bc0eaff683b0ce03e5e1f42b43d1863aa7545ef",
-        "thu_vien_khach": "1c01cfe2e3329e8eb15aa040e185de3f349059d420809a7d256b0dc2990197a8"
+        "thu_vien_khach": "1c01cfe2e3329e8eb15aa040e185de3f349059d420809a7d256b0dc2990197a8",
+        "tl_km": "54d7fc9c6398e8adeaddf1294bc0eaff683b0ce03e5e1f42b43d1863aa7545ef"
       }
     },
     "1eb1707d63719ed9599fc63a680b52b7": {
@@ -984,8 +1041,8 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "42daaa43ccb286678ec5a5776168e5237fc958a9181ea07d08d44fe38ce60475",
-        "thu_vien_khach": "c20ae3bbb0215242d1de80156a075555754cd0cfe415588c5b32809b2f3b87e8"
+        "thu_vien_khach": "c20ae3bbb0215242d1de80156a075555754cd0cfe415588c5b32809b2f3b87e8",
+        "tl_km": "42daaa43ccb286678ec5a5776168e5237fc958a9181ea07d08d44fe38ce60475"
       }
     },
     "2162f8451220e07f2e517af8a21a448c": {
@@ -994,8 +1051,8 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "513085df2ec966f21810570b4bf63ce8add9ca0ed9251cc08a89c4b77ade720d",
-        "thu_vien_khach": "45754d66c013205aad54b277ca6f8d3b4c1fa0e4e6aca6e74a599096fe951ff5"
+        "thu_vien_khach": "45754d66c013205aad54b277ca6f8d3b4c1fa0e4e6aca6e74a599096fe951ff5",
+        "tl_km": "513085df2ec966f21810570b4bf63ce8add9ca0ed9251cc08a89c4b77ade720d"
       }
     },
     "d8221d6410ae34848344f9189e721ee5": {
@@ -1004,8 +1061,8 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "564f8b07cea56ae9b16978030bdcfe2a634558dc6b4f0e46c53cb3770f98184e",
-        "thu_vien_khach": "e00f37886a52a4b50d2810949d03df5c6ba80d36ab41f3a6785443eced610f8b"
+        "thu_vien_khach": "e00f37886a52a4b50d2810949d03df5c6ba80d36ab41f3a6785443eced610f8b",
+        "tl_km": "564f8b07cea56ae9b16978030bdcfe2a634558dc6b4f0e46c53cb3770f98184e"
       }
     },
     "59af196db6bd6ef2fadbbc51da86dc95": {
@@ -1014,8 +1071,8 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "c567792b0746fc9d0bef4ced2bc43aa3b21fa39717902aa21bc648e4052a6176",
-        "thu_vien_khach": "f40376628f1ea03e996af416add1b174b7ff2ade79078b06f9d01d47fbc77c48"
+        "thu_vien_khach": "f40376628f1ea03e996af416add1b174b7ff2ade79078b06f9d01d47fbc77c48",
+        "tl_km": "c567792b0746fc9d0bef4ced2bc43aa3b21fa39717902aa21bc648e4052a6176"
       }
     },
     "d6c7afcf95b187f478e1faff489d0e81": {
@@ -1024,8 +1081,8 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "b052160b0b068f41f760a3cdcfe6c1916463439397278c42496060286a5ec055",
-        "thu_vien_khach": "24bf4d1f346d0cdeb899d58f6ced02bea1c9f61f308373dfeefcb1d37756e6d1"
+        "thu_vien_khach": "24bf4d1f346d0cdeb899d58f6ced02bea1c9f61f308373dfeefcb1d37756e6d1",
+        "tl_km": "b052160b0b068f41f760a3cdcfe6c1916463439397278c42496060286a5ec055"
       }
     },
     "dfa91a3814d08e960ac7b50d3b57e0e4": {
@@ -1034,32 +1091,38 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "43d4441d46f4fd7cd099cc9227a8ea2ebdc71e60465e5fdd86d495d1bb41db14",
-        "thu_vien_khach": "c349bb0f0430ccff08cc2231bab5bb94ff7bcbfd17397b43c21b13043c535a5a"
+        "thu_vien_khach": "c349bb0f0430ccff08cc2231bab5bb94ff7bcbfd17397b43c21b13043c535a5a",
+        "tl_km": "43d4441d46f4fd7cd099cc9227a8ea2ebdc71e60465e5fdd86d495d1bb41db14"
       }
     },
     "9248d61a2da57b20517d265f47ad107b": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "85b214ecdf0ad1949829033093b3fa4880ccf7bf700aee1b9d30208e3533eda5"
+        "cnc_la": "85b214ecdf0ad1949829033093b3fa4880ccf7bf700aee1b9d30208e3533eda5",
+        "tl_cnc": "c8b13c7424e9ba5fc1ebed6cba6225ad5af7bf7da9e9735dc99b133fd7891f1c"
       }
     },
     "c8181f7278fe0688f8d9539d96d5dcfa": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "670e4b2dbacac796d2b65d7c59d8c3675d429da5e165fa47a231441a877ca46b"
+        "cnc_la": "670e4b2dbacac796d2b65d7c59d8c3675d429da5e165fa47a231441a877ca46b",
+        "tl_cnc": "8702f30260b482358b7328ae737187d2c08c4541d30f9beac6494e147d2a52f8"
       }
     },
     "d3c2ec92af5744fa891fd2dc9a6438f8": {
       "q": [
-        "cnc_la"
+        "cnc_la",
+        "tl_cnc"
       ],
       "k": {
-        "cnc_la": "c693edd6bcf67ee4d616e0bd9f2323d9e441643890454147df87fa46e48d99f8"
+        "cnc_la": "c693edd6bcf67ee4d616e0bd9f2323d9e441643890454147df87fa46e48d99f8",
+        "tl_cnc": "880f17797f034f6e4fb35e24380073e71307e3b8a1a4b646ee5b1b2e7144b260"
       }
     },
     "736fc6fac5a3023a3543400206e405e5": {
@@ -1113,15 +1176,17 @@
         "la_tv",
         "sketchup_full_la",
         "thu_vien_khach",
+        "tl_cnc",
         "tl_full",
         "tl_km"
       ],
       "k": {
-        "tl_km": "3cfa1c3bf401b09eb50c1b3b83040251beb23bd2b7eed3c187727a63d79efca7",
         "thu_vien_khach": "9360f7224340ccb64d1d73709ffa5e594cbca7208c76b6fffe17df62202b0111",
         "sketchup_full_la": "b46bd795d56b85627c639672121dd96135a73be662a43b03e7a298b1666d729d",
+        "cnc_la": "fd304f1289de486c6e36a093c15bb7c9b139ebb393f1ca52dd122fe5649e5b8c",
         "tl_full": "c3882494e53a617415530d93062a0a6b35c315da160f06e5397a6b9ed452fb09",
-        "cnc_la": "fd304f1289de486c6e36a093c15bb7c9b139ebb393f1ca52dd122fe5649e5b8c"
+        "tl_km": "3cfa1c3bf401b09eb50c1b3b83040251beb23bd2b7eed3c187727a63d79efca7",
+        "tl_cnc": "00b3a5c9272681ef160e0218a1bc9ced25a8ecb4ebfb3e01cd102ea54acb8bb2"
       }
     },
     "8123288d79e433baf008e6008d1cc7d5": {
@@ -1130,8 +1195,8 @@
         "tl_km"
       ],
       "k": {
-        "tl_km": "064241a0e46e89080dd6ecb40b1513245d6bd3309e252631e381debc67f0ce0c",
-        "thu_vien_khach": "3d52498982e971208885758f19b21d76da602b9fe51dce4050e26717383708fa"
+        "thu_vien_khach": "3d52498982e971208885758f19b21d76da602b9fe51dce4050e26717383708fa",
+        "tl_km": "064241a0e46e89080dd6ecb40b1513245d6bd3309e252631e381debc67f0ce0c"
       }
     },
     "6211496e30a6ca23984ccc0beb6323a6": {
