@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T13:34:45",
+  "cap_nhat": "2026-12-03T13:43:19",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -1297,10 +1297,14 @@
         "la_tran",
         "la_tv",
         "sketchup_full_la",
-        "tl_full"
+        "thu_vien_khach",
+        "tl_full",
+        "tl_km"
       ],
       "k": {
         "tl_full": "c3882494e53a617415530d93062a0a6b35c315da160f06e5397a6b9ed452fb09",
+        "tl_km": "3cfa1c3bf401b09eb50c1b3b83040251beb23bd2b7eed3c187727a63d79efca7",
+        "thu_vien_khach": "9360f7224340ccb64d1d73709ffa5e594cbca7208c76b6fffe17df62202b0111",
         "sketchup_full_la": "b46bd795d56b85627c639672121dd96135a73be662a43b03e7a298b1666d729d"
       }
     },
