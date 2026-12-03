@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T11:47:04",
+  "cap_nhat": "2026-12-03T11:57:06",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -206,7 +206,8 @@
         "la_tv",
         "sketchup_full_la",
         "thu_vien_khach",
-        "tl_full"
+        "tl_full",
+        "tl_km"
       ],
       "k": {
         "tl_full": "0952e4f611762567931f31b69d0100b063b504ab31fe691cf6f36b2e6ee3376e",
@@ -1133,7 +1134,8 @@
     },
     "d79471eef0996bff06559ea4abaed7f7": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "be29f234492ba9248923badd6a9f30984c8dfbad291c9baa49ffb861b277aba2"
@@ -1141,7 +1143,8 @@
     },
     "f7bd44639ca569962dcfca0d674f19be": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "1c01cfe2e3329e8eb15aa040e185de3f349059d420809a7d256b0dc2990197a8"
@@ -1149,7 +1152,8 @@
     },
     "1eb1707d63719ed9599fc63a680b52b7": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "c20ae3bbb0215242d1de80156a075555754cd0cfe415588c5b32809b2f3b87e8"
@@ -1157,7 +1161,8 @@
     },
     "2162f8451220e07f2e517af8a21a448c": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "45754d66c013205aad54b277ca6f8d3b4c1fa0e4e6aca6e74a599096fe951ff5"
@@ -1165,7 +1170,8 @@
     },
     "d8221d6410ae34848344f9189e721ee5": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "e00f37886a52a4b50d2810949d03df5c6ba80d36ab41f3a6785443eced610f8b"
@@ -1173,7 +1179,8 @@
     },
     "59af196db6bd6ef2fadbbc51da86dc95": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "f40376628f1ea03e996af416add1b174b7ff2ade79078b06f9d01d47fbc77c48"
@@ -1181,7 +1188,8 @@
     },
     "e88fe4df208a9c9262d17e7d6b554c8f": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "fff292bcd64ca24858f6f3811c2871d62018e93d1d5593405fa30c28bd681627"
@@ -1189,7 +1197,8 @@
     },
     "d6c7afcf95b187f478e1faff489d0e81": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "24bf4d1f346d0cdeb899d58f6ced02bea1c9f61f308373dfeefcb1d37756e6d1"
@@ -1197,7 +1206,8 @@
     },
     "dfa91a3814d08e960ac7b50d3b57e0e4": {
       "q": [
-        "thu_vien_khach"
+        "thu_vien_khach",
+        "tl_km"
       ],
       "k": {
         "thu_vien_khach": "c349bb0f0430ccff08cc2231bab5bb94ff7bcbfd17397b43c21b13043c535a5a"
