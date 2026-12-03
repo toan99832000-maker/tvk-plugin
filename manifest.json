@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03T09:34:00",
+  "cap_nhat": "2026-12-03T09:36:38",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -198,6 +198,22 @@
         "sketchup_full_la": "888e7f2e33cdcac3489792b3c0217a9a097e29d86de082be368968580718fed4"
       }
     },
+    "668087a0e708a7d9688e5a5d17f7627b": {
+      "q": [
+        "la_cua",
+        "la_nt",
+        "la_tran",
+        "la_tv",
+        "sketchup_full_la",
+        "thu_vien_khach",
+        "tl_full"
+      ],
+      "k": {
+        "tl_full": "0952e4f611762567931f31b69d0100b063b504ab31fe691cf6f36b2e6ee3376e",
+        "sketchup_full_la": "e08c4e4c6d386a85a5fd6ce80a046a0fa2c53916194e3b87c394458b2993caac",
+        "thu_vien_khach": "4e2acc829a750756d5a0cf29477428c4fe981d166fcef6f12e37cd39343c52c8"
+      }
+    },
     "02410a645e230226179cb240f506314c": {
       "q": [
         "la_cua",
@@ -210,6 +226,20 @@
       "k": {
         "tl_full": "31596e0a4cb69f58536f5e6a15a2702bd6b3d701fc8e9369c4773508e767ef39",
         "sketchup_full_la": "0ee96297154cc7eeb90e53a92b4090c795cec42e97c83826c31309fe67873422"
+      }
+    },
+    "749d23de8525d00e79472386ef08caa5": {
+      "q": [
+        "la_cua",
+        "la_nt",
+        "la_tran",
+        "la_tv",
+        "sketchup_full_la",
+        "tl_full"
+      ],
+      "k": {
+        "tl_full": "1990ab123af9741f01860673d0cb34d106eb824e90ba094f4228858845d46f3e",
+        "sketchup_full_la": "0ad02d66630eab96fbe56354d292a76cf321573101aae48321a37edb76183411"
       }
     },
     "fe5865f52140b13e86e435b17307bac7": {
@@ -364,6 +394,20 @@
       "k": {
         "tl_full": "2bc8e99c73ca86dab1efa423def83cb6f14e730799ca2606b072fff7a8a2d9fc",
         "sketchup_full_la": "a3a81817692aba798883d5602610cefaf2f52458ebb4c7d6111f99c9b2d21875"
+      }
+    },
+    "be2feef5935d294dbd10980eb9451b60": {
+      "q": [
+        "la_cua",
+        "la_nt",
+        "la_tran",
+        "la_tv",
+        "sketchup_full_la",
+        "tl_full"
+      ],
+      "k": {
+        "tl_full": "f270262c5508faf00cdea5e00194141863e5ff51d9fc4afee64bc84e07d0ba93",
+        "sketchup_full_la": "50426d3519c8db3a01dc40b8cbd58f96fad814cd5c1b7c554106bfef2c833826"
       }
     },
     "6fea983fc122bb5eaa5fd59dcc9e6045": {
@@ -676,6 +720,20 @@
         "sketchup_full_la": "2490dc989d30a296cfb00243ec73b1de49f538c39857149ed0f5a463e49b6df1"
       }
     },
+    "2e0d095ff0fed6a12ffdf0ed84403656": {
+      "q": [
+        "la_cua",
+        "la_nt",
+        "la_tran",
+        "la_tv",
+        "sketchup_full_la",
+        "tl_full"
+      ],
+      "k": {
+        "tl_full": "67c9bfe7ac38c4a0b2cc3bb46b26fef3d46874fa0e5cc137cafb3c9b84b0acac",
+        "sketchup_full_la": "7c823f07c663e6d46a58949c3760f3dd2d71c1f36f9f349956485bc57b5bae24"
+      }
+    },
     "51b2483627eeb08e812010529f073d51": {
       "q": [
         "la_cua",
@@ -716,6 +774,20 @@
       "k": {
         "tl_full": "596f2fa49e20ca2a5209a9a5c2d6e7897d09fe35d1755f0baf8839c1ddae87c2",
         "sketchup_full_la": "c78e8bd0ef93221ce0a2abe868e84e9067934e17260d9c3f9786ed552533117c"
+      }
+    },
+    "39b8b61eb4956953809e4df5e769d9af": {
+      "q": [
+        "la_cua",
+        "la_nt",
+        "la_tran",
+        "la_tv",
+        "sketchup_full_la",
+        "tl_full"
+      ],
+      "k": {
+        "tl_full": "db1be133479d6f9115c95b191bd06d9c7a49ec1534413a9d148f84220a51e7d5",
+        "sketchup_full_la": "d8083568ba4c9694aa6e670dde45280567f8a6b6dcd118bd4d3bc62eabb0cde4"
       }
     },
     "3494e90e10f284501bd2099a6ffb48e7": {
@@ -1097,6 +1169,14 @@
       ],
       "k": {
         "thu_vien_khach": "e00f37886a52a4b50d2810949d03df5c6ba80d36ab41f3a6785443eced610f8b"
+      }
+    },
+    "59af196db6bd6ef2fadbbc51da86dc95": {
+      "q": [
+        "thu_vien_khach"
+      ],
+      "k": {
+        "thu_vien_khach": "f40376628f1ea03e996af416add1b174b7ff2ade79078b06f9d01d47fbc77c48"
       }
     },
     "e88fe4df208a9c9262d17e7d6b554c8f": {
