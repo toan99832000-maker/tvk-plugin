@@ -1,0 +1,87 @@
+{
+  "ban": 1,
+  "goi": [
+    {
+      "id": "sketchup_full_th",
+      "ten": "Sketchup Full TH",
+      "version": "4.9.0",
+      "file": "sketchup_full_th-4.9.0.tvk",
+      "sha256": "685ae655091d45f380ee5c60a42ce47387a2b533482aee827f72de0b9ebd429f",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_full_th-4.9.0/sketchup_full_th-4.9.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "dtd_th",
+      "ten": "Sketchup Full PL TH",
+      "version": "2.8.2",
+      "file": "dtd_th-2.8.2.tvk",
+      "sha256": "675989e61e5cbb70ff8423c939cc4605b9183bd0e6e0c3a1224f6bcdcc5c6861",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.8.2/dtd_th-2.8.2.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "cnc_th",
+      "ten": "หลักสูตร SketchUp CNC 2026",
+      "version": "1.0",
+      "file": "cnc_th-1.0.tvk",
+      "sha256": "93c3da11ac5062e61de94da3a9bd4105101981b5fafdc850d7103356aa608eb7",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_th-1.0/cnc_th-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "chay",
+      "goc": "SketchUp_CNC_2026_TH_Setup.exe"
+    },
+    {
+      "id": "tl_full_th",
+      "ten": "เอกสาร Sketchup Full TH",
+      "version": "1.0",
+      "file": "tl_full_th-1.0.tvk",
+      "sha256": "16bc8f74f66540bc2b97ff1fa7a449bddc8f1b2ac1e713cdca46ff3b99b79117",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_full_th-1.0/tl_full_th-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
+    },
+    {
+      "id": "tl_pl_th",
+      "ten": "เอกสาร Sketchup Full PL TH",
+      "version": "1.0",
+      "file": "tl_pl_th-1.0.tvk",
+      "sha256": "1f39cc832444f6a4c16c0b08f477abc9762f45aa3b495509068cbe5bbecea50b",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_pl_th-1.0/tl_pl_th-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu"
+    },
+    {
+      "id": "tvk_capnhat",
+      "ten": "tvk_capnhat",
+      "version": "1.7",
+      "file": "tvk_capnhat-th-1.7.rbz",
+      "sha256": "174826fde72e26810f04a7fd903435ec5b36197c55e8a07da096c7506cfd6ff3",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-1.7/tvk_capnhat-th-1.7.rbz",
+      "tat_ca": true
+    }
+  ],
+  "don": {
+    "04414ca218f0046045aa9996290633fd": {
+      "q": [
+        "cnc_th",
+        "dtd_th",
+        "sketchup_full_th",
+        "tl_full_th",
+        "tl_pl_th"
+      ],
+      "k": {
+        "sketchup_full_th": "f0be2e30337736009901fbb515df8ae08d91125eec7c3a4f7be28162e5c8cdbd",
+        "dtd_th": "6e5d45f37712644abaf5e78e0ad35b687ecc54e1aa3513d813c5509c75251c36",
+        "cnc_th": "962b7c00f6c670c946eb7dcaf5ab943811a1d9ecec03576c5ae22f698c74f9c4",
+        "tl_full_th": "b4325972c1df9711980cbe7a87639141cc3ffdff0f27381d8cfd8d06896c44bd",
+        "tl_pl_th": "262561dc337c27fb0c3ebb7fa21aef42cf95b1e1f70380e1f7a5dfe95be22e46"
+      }
+    }
+  },
+  "cap_nhat": "2026-12-05T10:22:45"
+}
