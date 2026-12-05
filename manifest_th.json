@@ -63,25 +63,84 @@
       "sha256": "174826fde72e26810f04a7fd903435ec5b36197c55e8a07da096c7506cfd6ff3",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-1.7/tvk_capnhat-th-1.7.rbz",
       "tat_ca": true
+    },
+    {
+      "id": "thu_vien_khach_th",
+      "ten": "คลังโมเดล SketchUp 2026",
+      "version": "2.8",
+      "file": "thu_vien_khach_th-2.8.tvk",
+      "sha256": "f58c82b70b82962a18d199074aa997d9b741d33e0aa2eea28b3f384a5558f260",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.8/thu_vien_khach_th-2.8.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "van_materials",
+      "ten": "คลังวัสดุ (คลังโมเดล 2026)",
+      "version": "2.30",
+      "file": "van_materials-2.30.tvk",
+      "sha256": "923993d37f197000b81d59ca4dc1fa6d6a5b09d33101a4b3c557949a7d865954",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/van_materials-2.30/van_materials-2.30.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "bestlib_interior_th",
+      "ten": "BESTLIB Interior TH",
+      "version": "1.0",
+      "file": "bestlib_interior_th-1.0.tvk",
+      "sha256": "017ad5df799075882d942b33e358952a66e0afd886ec56da51b5299b9e8387f1",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/bestlib_interior_th-1.0/bestlib_interior_th-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "nbox_light_effect",
+      "ten": "NBOX Light Effect",
+      "version": "0.1.0",
+      "file": "nbox_light_effect-0.1.0.tvk",
+      "sha256": "25e2c848934429d6ef9bfb80d1d56c0f291fd59f7dc066206a96df3515497379",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/nbox_light_effect-0.1.0/nbox_light_effect-0.1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "en_mode",
+      "ten": "EN Mode (English)",
+      "version": "1.0.0",
+      "file": "en_mode-1.0.0.tvk",
+      "sha256": "dc8efadb397db7302641edef7b86b1dce9bb2ec9c19a862737b8181db0f178b6",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.0/en_mode-1.0.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true
     }
   ],
   "don": {
     "04414ca218f0046045aa9996290633fd": {
       "q": [
-        "cnc_th",
-        "dtd_th",
-        "sketchup_full_th",
-        "tl_full_th",
-        "tl_pl_th"
+        "*"
       ],
       "k": {
         "sketchup_full_th": "f0be2e30337736009901fbb515df8ae08d91125eec7c3a4f7be28162e5c8cdbd",
         "dtd_th": "6e5d45f37712644abaf5e78e0ad35b687ecc54e1aa3513d813c5509c75251c36",
         "cnc_th": "962b7c00f6c670c946eb7dcaf5ab943811a1d9ecec03576c5ae22f698c74f9c4",
         "tl_full_th": "b4325972c1df9711980cbe7a87639141cc3ffdff0f27381d8cfd8d06896c44bd",
-        "tl_pl_th": "262561dc337c27fb0c3ebb7fa21aef42cf95b1e1f70380e1f7a5dfe95be22e46"
+        "tl_pl_th": "262561dc337c27fb0c3ebb7fa21aef42cf95b1e1f70380e1f7a5dfe95be22e46",
+        "thu_vien_khach_th": "360323dd983fc6295958ade54db282295ebe73cb7590ca8aeff05a2afc1d6d8f",
+        "van_materials": "e65b56bd5268b0a9f2f1eb09c0974ee15d2f4598d7656091c0c8a7a2d8991a63",
+        "bestlib_interior_th": "b70533241ab9b02f7e988ca85ae116b7eacdde32e118f222cf8bc8ea161c98dc",
+        "nbox_light_effect": "ee48f8ccef12de69fa66f69524ba1b23d6ba5617ed6caa235c0f2b36efddde32",
+        "en_mode": "ac7f244dfd2b63adf23c23e5f9fa25f50f32bb05e0d53312a55e1345eea7301e"
+      }
+    },
+    "7019db26e70dbcb4afb9ce4f6add5068": {
+      "q": [
+        "nbox_light_effect"
+      ],
+      "k": {
+        "nbox_light_effect": "a1b933a16d5f0a69b3341b41d900171fddc67a9b4c56399e5e2d0f976c431859"
       }
     }
   },
-  "cap_nhat": "2026-12-05T10:22:45"
+  "cap_nhat": "2026-12-05T16:37:58"
 }
