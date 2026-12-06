@@ -86,10 +86,10 @@
     {
       "id": "en_mode",
       "ten": "EN Mode (English)",
-      "version": "1.0.2",
-      "file": "en_mode-1.0.2.tvk",
-      "sha256": "9ae1bf489be9e53ba991516169931721130cc6d4eb49682e62617571188607c3",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.2/en_mode-1.0.2.tvk",
+      "version": "1.0.3",
+      "file": "en_mode-1.0.3.tvk",
+      "sha256": "40dc4af22e3b397a47f252ec6abb4cb0b80762012e42d5bf383df12d62f74aed",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.3/en_mode-1.0.3.tvk",
       "can_ma": true,
       "ma_hoa": true
     }
@@ -183,5 +183,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-06T08:49:19"
+  "cap_nhat": "2026-12-06T08:52:07"
 }
