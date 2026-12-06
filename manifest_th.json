@@ -164,10 +164,15 @@
     },
     "1ad53cd8fe39a68ac9492a081e8f95e5": {
       "q": [
-        "*"
+        "bestlib_interior_th",
+        "dtd_th",
+        "en_mode",
+        "nbox_light_effect",
+        "thu_vien_khach_th",
+        "tl_pl_th",
+        "van_materials"
       ],
       "k": {
-        "cnc_th": "f972c99a5878708291848644727a745ed389892b0243a70de76879c3ffbc1d3e",
         "tl_pl_th": "c0a25916c5f7a85ec2fac3f9a4b4a3cf940f2e6022580c6333ef61d7e25a8c4b",
         "van_materials": "56a23ab92ec8f9b149c5d037b59e6606cbae4a5c1b5580c694546b621d54b1c2",
         "bestlib_interior_th": "c72e2af2d89f1bb16aa9ebada39618aeac3851918ce9e4125a18c77606b5d575",
@@ -178,5 +183,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-06T08:27:58"
+  "cap_nhat": "2026-12-06T08:37:41"
 }
