@@ -76,20 +76,20 @@
     {
       "id": "thu_vien_khach_th",
       "ten": "Model Library 2026",
-      "version": "2.9.2",
-      "file": "thu_vien_khach_th-2.9.2.tvk",
-      "sha256": "4da4f2861d1efee16d3ff384fd5820cd0ed6787104b97e06ffb5eee22b3c83f7",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.2/thu_vien_khach_th-2.9.2.tvk",
+      "version": "2.9.3",
+      "file": "thu_vien_khach_th-2.9.3.tvk",
+      "sha256": "c3bfe1ecf273d8a6064628a63459734e1dd165dae80345cb2d858a1054a855a3",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.3/thu_vien_khach_th-2.9.3.tvk",
       "can_ma": true,
       "ma_hoa": true
     },
     {
       "id": "en_mode",
       "ten": "EN Mode (English)",
-      "version": "1.0.5",
-      "file": "en_mode-1.0.5.tvk",
-      "sha256": "ba0404b1877fe982c9759f5ac57d3eda43646a9f30a446d224600a3c0c7706d2",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.5/en_mode-1.0.5.tvk",
+      "version": "1.0.6",
+      "file": "en_mode-1.0.6.tvk",
+      "sha256": "07f924c42bdd6279d3452f33d94722a51034c697b3ecbc26a045a50660f87253",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.6/en_mode-1.0.6.tvk",
       "can_ma": true,
       "ma_hoa": true
     }
@@ -223,5 +223,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-06T10:15:04"
+  "cap_nhat": "2026-12-06T10:17:02"
 }
