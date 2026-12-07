@@ -341,7 +341,19 @@
         "thu_vien_khach_th": "f99b2b8c6294b49abb7b44c2fedb347e08cdf27785b353c91549941e7354cff6",
         "en_mode": "37a85d77a779bdb0b0a18e652a1d572ad5294550c4188ec44974ec7d666e59e4"
       }
+    },
+    "c263efffecf659927838fc30cc9cfcba": {
+      "q": [
+        "en_mode",
+        "thu_vien_khach_th",
+        "van_materials"
+      ],
+      "k": {
+        "van_materials": "4aafdeaed30c608aef5aa017a58260e00bf7f74edefd22bd61fceb681cfc1fee",
+        "thu_vien_khach_th": "d707904cbbec6d25c49722adfa0a26204cd05763dce53b9268782102be4c0945",
+        "en_mode": "71dfb8d7e1c26d1d915bc9f3844da45dbd0afd6a9897030ab9f2c6f2cd1b4ae4"
+      }
     }
   },
-  "cap_nhat": "2026-12-07T14:07:03"
+  "cap_nhat": "2026-12-07T14:08:07"
 }
