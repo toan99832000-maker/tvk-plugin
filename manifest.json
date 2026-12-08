@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-08T23:22:58",
+  "cap_nhat": "2026-12-08T23:32:46",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -108,10 +108,10 @@
     {
       "id": "thu_vien_khach",
       "ten": "ຄັງໂມເດວ SketchUp 2026",
-      "version": "3.5",
-      "file": "thu_vien_khach-3.5.tvk",
-      "sha256": "793471284e8f2abb6789b00cf6f4a931dda872bd62d2cab82c3944645d365fac",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-3.5/thu_vien_khach-3.5.tvk",
+      "version": "3.6",
+      "file": "thu_vien_khach-3.6.tvk",
+      "sha256": "68261b84363c1c0cb449e2a9ddaa42b1690baf4d3d6e9f24b83dddf5edc8a8b3",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-3.6/thu_vien_khach-3.6.tvk",
       "can_ma": true,
       "ma_hoa": true
     }
