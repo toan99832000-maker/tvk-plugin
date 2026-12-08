@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-08T21:43:53",
+  "cap_nhat": "2026-12-08T21:45:17",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -13,10 +13,10 @@
     {
       "id": "tvk_capnhat",
       "ten": "tvk_capnhat",
-      "version": "1.6",
-      "file": "tvk_capnhat-1.6.rbz",
-      "sha256": "a08220be348962a28eabe0fce1dc5ed113bbbfd24ffe57c12739865b74c0103d",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.6/tvk_capnhat-1.6.rbz",
+      "version": "1.7",
+      "file": "tvk_capnhat-1.7.rbz",
+      "sha256": "0f49238d56970cd4e432007f4c4ad83230a6aa850bd559e9c2d98b61457c593e",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-1.7/tvk_capnhat-1.7.rbz",
       "tat_ca": true
     },
     {
