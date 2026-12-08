@@ -55,16 +55,6 @@
       "ma_hoa": true
     },
     {
-      "id": "thu_vien_khach_th",
-      "ten": "Model Library 2026",
-      "version": "2.9.6",
-      "file": "thu_vien_khach_th-2.9.6.tvk",
-      "sha256": "952ff4c97541251480964ede3c0d0cf842fe7eb4ec05b594e612d6d09039fec2",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.6/thu_vien_khach_th-2.9.6.tvk",
-      "can_ma": true,
-      "ma_hoa": true
-    },
-    {
       "id": "en_mode",
       "ten": "EN Mode (English)",
       "version": "1.0.10",
@@ -85,15 +75,6 @@
       "ma_hoa": true
     },
     {
-      "id": "tvk_capnhat",
-      "ten": "tvk_capnhat",
-      "version": "1.9",
-      "file": "tvk_capnhat-th-1.9.rbz",
-      "sha256": "8e1a4bdeef394f810efd2f0b1deaa98ca9e8ba5612cf420d4fa1bddebd1333a3",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-1.9/tvk_capnhat-th-1.9.rbz",
-      "tat_ca": true
-    },
-    {
       "id": "dtd_th",
       "ten": "SKETCHUP FULL PL",
       "version": "2.9.3",
@@ -102,6 +83,25 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.3/dtd_th-2.9.3.tvk",
       "can_ma": true,
       "ma_hoa": true
+    },
+    {
+      "id": "thu_vien_khach_th",
+      "ten": "Model Library 2026",
+      "version": "2.9.7",
+      "file": "thu_vien_khach_th-2.9.7.tvk",
+      "sha256": "b362e0a341bfa8b1847a57e08fbf72789f9591b2246484d076aa2dae9a0de543",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.7/thu_vien_khach_th-2.9.7.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "tvk_capnhat",
+      "ten": "tvk_capnhat",
+      "version": "2.0",
+      "file": "tvk_capnhat-th-2.0.rbz",
+      "sha256": "356ae1845ea7b915595c22d4f34a474f15cd07d965655b2b5e883681369f803b",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.0/tvk_capnhat-th-2.0.rbz",
+      "tat_ca": true
     }
   ],
   "don": {
@@ -404,5 +404,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-08T18:20:31"
+  "cap_nhat": "2026-12-08T18:23:57"
 }
