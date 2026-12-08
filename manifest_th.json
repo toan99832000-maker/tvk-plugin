@@ -75,15 +75,6 @@
       "ma_hoa": true
     },
     {
-      "id": "tvk_capnhat",
-      "ten": "tvk_capnhat",
-      "version": "1.8",
-      "file": "tvk_capnhat-th-1.8.rbz",
-      "sha256": "1eeb5d4337bd2bbb75c6f035b64aefdefaf7b131ecfeda059b5c22210c578b80",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-1.8/tvk_capnhat-th-1.8.rbz",
-      "tat_ca": true
-    },
-    {
       "id": "dtd_th",
       "ten": "SKETCHUP FULL PL",
       "version": "2.9.2",
@@ -102,6 +93,15 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/van_materials-2.31/van_materials-2.31.tvk",
       "can_ma": true,
       "ma_hoa": true
+    },
+    {
+      "id": "tvk_capnhat",
+      "ten": "tvk_capnhat",
+      "version": "1.9",
+      "file": "tvk_capnhat-th-1.9.rbz",
+      "sha256": "8e1a4bdeef394f810efd2f0b1deaa98ca9e8ba5612cf420d4fa1bddebd1333a3",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-1.9/tvk_capnhat-th-1.9.rbz",
+      "tat_ca": true
     }
   ],
   "don": {
@@ -404,5 +404,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-08T18:02:18"
+  "cap_nhat": "2026-12-08T18:11:39"
 }
