@@ -372,7 +372,16 @@
         "thu_vien_khach_th": "65063648477ed6ea0ccf5878dd034900fb30d83c280da875dcd56dfc5bcd7221",
         "en_mode": "ad8d71ad4cf8486302dad3a83e58d805af2a84e9b4cc7862b639372a1864c9d1"
       }
+    },
+    "f36e330eb0145d04def7259ef6406ac9": {
+      "q": [
+        "cnc_th",
+        "sketchup_th_cnc"
+      ],
+      "k": {
+        "cnc_th": "d9df3801fb5cc3a1e83e0f23113acfaaf33a389360be10223a81cb95b76c48e9"
+      }
     }
   },
-  "cap_nhat": "2026-12-08T13:54:32"
+  "cap_nhat": "2026-12-08T06:55:05"
 }
