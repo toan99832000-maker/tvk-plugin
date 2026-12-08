@@ -96,10 +96,10 @@
     {
       "id": "thu_vien_khach_th",
       "ten": "Model Library 2026",
-      "version": "2.9.8",
-      "file": "thu_vien_khach_th-2.9.8.tvk",
-      "sha256": "6fcf6c51e92e1a603cc92fa7b79843d987acb79c9807998b5dc11357f8989aa9",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.8/thu_vien_khach_th-2.9.8.tvk",
+      "version": "2.9.9",
+      "file": "thu_vien_khach_th-2.9.9.tvk",
+      "sha256": "252252bba9633b66a79cc16f77d425929e34c860c8fd97620c7a1c8b0a62df95",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.9/thu_vien_khach_th-2.9.9.tvk",
       "can_ma": true,
       "ma_hoa": true
     }
@@ -484,5 +484,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-08T23:23:41"
+  "cap_nhat": "2026-12-08T23:33:19"
 }
