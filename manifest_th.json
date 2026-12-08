@@ -55,16 +55,6 @@
       "ma_hoa": true
     },
     {
-      "id": "en_mode",
-      "ten": "EN Mode (English)",
-      "version": "1.0.10",
-      "file": "en_mode-1.0.10.tvk",
-      "sha256": "788f243b835908a20746006f74b283cd596c292b24d71fd5b54eda9cac8d504d",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.10/en_mode-1.0.10.tvk",
-      "can_ma": true,
-      "ma_hoa": true
-    },
-    {
       "id": "van_materials",
       "ten": "คลังวัสดุ (คลังโมเดล 2026)",
       "version": "2.31",
@@ -102,6 +92,16 @@
       "sha256": "356ae1845ea7b915595c22d4f34a474f15cd07d965655b2b5e883681369f803b",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.0/tvk_capnhat-th-2.0.rbz",
       "tat_ca": true
+    },
+    {
+      "id": "en_mode",
+      "ten": "EN Mode (English)",
+      "version": "1.0.11",
+      "file": "en_mode-1.0.11.tvk",
+      "sha256": "9e731d4e164c5c50aa33987fe51715fd86fa443ec2acb6780dc1bba67c56206e",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.11/en_mode-1.0.11.tvk",
+      "can_ma": true,
+      "ma_hoa": true
     }
   ],
   "don": {
@@ -444,5 +444,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-08T13:09:35"
+  "cap_nhat": "2026-12-08T20:51:33"
 }
