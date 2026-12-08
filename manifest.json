@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-08T14:13:11",
+  "cap_nhat": "2026-12-08T21:43:53",
   "goi": [
     {
       "id": "khoa_hoc_la",
@@ -74,26 +74,6 @@
       "ma_hoa": true
     },
     {
-      "id": "dtd_vn",
-      "ten": "Sketchup Full PL LA",
-      "version": "2.8.2",
-      "file": "dtd_vn-2.8.2.tvk",
-      "sha256": "3b77be66f395f59cdccd86d584e1a2b30f38d08e532acf07b6bb13423f9e9869",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_vn-2.8.2/dtd_vn-2.8.2.tvk",
-      "can_ma": true,
-      "ma_hoa": true
-    },
-    {
-      "id": "thu_vien_khach",
-      "ten": "ຄັງໂມເດວ SketchUp 2026",
-      "version": "3.2",
-      "file": "thu_vien_khach-3.2.tvk",
-      "sha256": "1502a4b27b423ebd78dc401a01f5cee81f705e2280d7060e2e4fe4e1c7f5a5ef",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-3.2/thu_vien_khach-3.2.tvk",
-      "can_ma": true,
-      "ma_hoa": true
-    },
-    {
       "id": "cnc_la",
       "ten": "ຫຼັກສູດ SketchUp CNC 2026",
       "version": "1.2",
@@ -112,6 +92,26 @@
       "file": "tvk_thu-1.0.tvk",
       "sha256": "84df62da184a581d8dcc6f284e02e2476c1b24f37e684665cc3d2744f9fc2a77",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_thu-1.0/tvk_thu-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "dtd_vn",
+      "ten": "Sketchup Full PL LA",
+      "version": "2.8.3",
+      "file": "dtd_vn-2.8.3.tvk",
+      "sha256": "994a8f666110ef1fc3e02051d1399b4133d4d8847ac45e11614e5843ab0ce93b",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_vn-2.8.3/dtd_vn-2.8.3.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "thu_vien_khach",
+      "ten": "ຄັງໂມເດວ SketchUp 2026",
+      "version": "3.3",
+      "file": "thu_vien_khach-3.3.tvk",
+      "sha256": "763e1349bf1b3864f0bd7cc9ac27a8d128ce0602de72889778824b24084eec67",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach-3.3/thu_vien_khach-3.3.tvk",
       "can_ma": true,
       "ma_hoa": true
     }
