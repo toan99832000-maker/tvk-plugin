@@ -25,16 +25,6 @@
       "dich": "tai_lieu"
     },
     {
-      "id": "van_materials",
-      "ten": "คลังวัสดุ (คลังโมเดล 2026)",
-      "version": "2.30",
-      "file": "van_materials-2.30.tvk",
-      "sha256": "923993d37f197000b81d59ca4dc1fa6d6a5b09d33101a4b3c557949a7d865954",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/van_materials-2.30/van_materials-2.30.tvk",
-      "can_ma": true,
-      "ma_hoa": true
-    },
-    {
       "id": "bestlib_interior_th",
       "ten": "BESTLIB Interior TH",
       "version": "1.0",
@@ -61,16 +51,6 @@
       "file": "sketchup_th_cnc-1.2.7.7.tvk",
       "sha256": "a9ae3e30c24e19f71b4e000cea44de597cbc72aaf755ef4b13657adb2d08bdc8",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_th_cnc-1.2.7.7/sketchup_th_cnc-1.2.7.7.tvk",
-      "can_ma": true,
-      "ma_hoa": true
-    },
-    {
-      "id": "dtd_th",
-      "ten": "SKETCHUP FULL PL",
-      "version": "2.9.1",
-      "file": "dtd_th-2.9.1.tvk",
-      "sha256": "f48ed7f5352e802405cd7542290858dfc7a8881c152aa08832b26fff9a9cbbec",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.1/dtd_th-2.9.1.tvk",
       "can_ma": true,
       "ma_hoa": true
     },
@@ -102,6 +82,26 @@
       "sha256": "1eeb5d4337bd2bbb75c6f035b64aefdefaf7b131ecfeda059b5c22210c578b80",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-1.8/tvk_capnhat-th-1.8.rbz",
       "tat_ca": true
+    },
+    {
+      "id": "dtd_th",
+      "ten": "SKETCHUP FULL PL",
+      "version": "2.9.2",
+      "file": "dtd_th-2.9.2.tvk",
+      "sha256": "dc56374bbc0ff6653891a88a8660b9ae67f0e45cdf2a7bd8f1136721a6a53e7b",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.2/dtd_th-2.9.2.tvk",
+      "can_ma": true,
+      "ma_hoa": true
+    },
+    {
+      "id": "van_materials",
+      "ten": "คลังวัสดุ (คลังโมเดล 2026)",
+      "version": "2.31",
+      "file": "van_materials-2.31.tvk",
+      "sha256": "9c87c81c5ea41777d9755c6f2dc0266e8d88fbfd54f30ccdf2026626e07d5eba",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/van_materials-2.31/van_materials-2.31.tvk",
+      "can_ma": true,
+      "ma_hoa": true
     }
   ],
   "don": {
@@ -404,5 +404,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-08T14:51:03"
+  "cap_nhat": "2026-12-08T18:02:18"
 }
