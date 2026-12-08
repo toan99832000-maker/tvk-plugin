@@ -92,6 +92,16 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.9/en_mode-1.0.9.tvk",
       "can_ma": true,
       "ma_hoa": true
+    },
+    {
+      "id": "sketchup_th_cnc",
+      "ten": "SketchUp TH (CNC Tools)",
+      "version": "1.2.7.7",
+      "file": "sketchup_th_cnc-1.2.7.7.tvk",
+      "sha256": "a9ae3e30c24e19f71b4e000cea44de597cbc72aaf755ef4b13657adb2d08bdc8",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_th_cnc-1.2.7.7/sketchup_th_cnc-1.2.7.7.tvk",
+      "can_ma": true,
+      "ma_hoa": true
     }
   ],
   "don": {
@@ -107,7 +117,8 @@
         "nbox_light_effect": "ee48f8ccef12de69fa66f69524ba1b23d6ba5617ed6caa235c0f2b36efddde32",
         "dtd_th": "6e5d45f37712644abaf5e78e0ad35b687ecc54e1aa3513d813c5509c75251c36",
         "thu_vien_khach_th": "360323dd983fc6295958ade54db282295ebe73cb7590ca8aeff05a2afc1d6d8f",
-        "en_mode": "ac7f244dfd2b63adf23c23e5f9fa25f50f32bb05e0d53312a55e1345eea7301e"
+        "en_mode": "ac7f244dfd2b63adf23c23e5f9fa25f50f32bb05e0d53312a55e1345eea7301e",
+        "sketchup_th_cnc": "a7b15e615a16fc65704328f3f3e8d9a8dbbf82b5dc3c5be954cc4e3e95921ef6"
       }
     },
     "7019db26e70dbcb4afb9ce4f6add5068": {
@@ -345,7 +356,6 @@
     "0fca03eb76cf0e1c6b46e9c70011576f": {
       "q": [
         "bestlib_interior_th",
-        "cnc_th",
         "dtd_th",
         "en_mode",
         "nbox_light_effect",
@@ -354,7 +364,6 @@
         "van_materials"
       ],
       "k": {
-        "cnc_th": "47db14b6ad211b00dcc2cf310dfc2765ed5b2b223e62fb246f2b3c68d0798583",
         "tl_pl_th": "77178eba59d168d729ccd0a35f530f2f155b9f6e9f78a5454a6212841701b2ce",
         "van_materials": "da0fb6661fe3e1a3702234a69a23f36d7672bd3f5c7fa5ed0a76c3ecad7e2e6f",
         "bestlib_interior_th": "1bff9967b05c14441e8bf1bc1b126c42c4c8f3bca4d832d0ed7f2b1fbf31023c",
@@ -365,5 +374,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-07T14:44:56"
+  "cap_nhat": "2026-12-08T13:54:32"
 }
