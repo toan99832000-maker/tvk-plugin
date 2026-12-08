@@ -75,16 +75,6 @@
       "ma_hoa": true
     },
     {
-      "id": "dtd_th",
-      "ten": "SKETCHUP FULL PL",
-      "version": "2.9.2",
-      "file": "dtd_th-2.9.2.tvk",
-      "sha256": "dc56374bbc0ff6653891a88a8660b9ae67f0e45cdf2a7bd8f1136721a6a53e7b",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.2/dtd_th-2.9.2.tvk",
-      "can_ma": true,
-      "ma_hoa": true
-    },
-    {
       "id": "van_materials",
       "ten": "คลังวัสดุ (คลังโมเดล 2026)",
       "version": "2.31",
@@ -102,6 +92,16 @@
       "sha256": "8e1a4bdeef394f810efd2f0b1deaa98ca9e8ba5612cf420d4fa1bddebd1333a3",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-1.9/tvk_capnhat-th-1.9.rbz",
       "tat_ca": true
+    },
+    {
+      "id": "dtd_th",
+      "ten": "SKETCHUP FULL PL",
+      "version": "2.9.3",
+      "file": "dtd_th-2.9.3.tvk",
+      "sha256": "7a73ec01ac955ff3cc75fc69ae75cd2efcb3bbb4786d94348c4477f676657823",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.3/dtd_th-2.9.3.tvk",
+      "can_ma": true,
+      "ma_hoa": true
     }
   ],
   "don": {
@@ -404,5 +404,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-08T18:11:39"
+  "cap_nhat": "2026-12-08T18:20:31"
 }
