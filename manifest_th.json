@@ -89,21 +89,6 @@
       ]
     },
     {
-      "id": "dtd_th",
-      "ten": "SKETCHUP FULL PL",
-      "version": "2.9.3",
-      "file": "dtd_th-2.9.3.tvk",
-      "sha256": "7a73ec01ac955ff3cc75fc69ae75cd2efcb3bbb4786d94348c4477f676657823",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.3/dtd_th-2.9.3.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "xoa": [
-        "dtd_vn",
-        "dtd_vn.rb",
-        ".tvk/dtd_th.version"
-      ]
-    },
-    {
       "id": "thu_vien_khach_th",
       "ten": "Model Library 2026",
       "version": "2.9.9",
@@ -161,12 +146,27 @@
       ]
     },
     {
+      "id": "dtd_th",
+      "ten": "SKETCHUP FULL PL",
+      "version": "2.9.4",
+      "file": "dtd_th-2.9.4.tvk",
+      "sha256": "e9a1b18fea72deb5973446e094fa2887e33ea4a1474eed5ff00cc6370a0dfde1",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.4/dtd_th-2.9.4.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "dtd_vn",
+        "dtd_vn.rb",
+        ".tvk/dtd_th.version"
+      ]
+    },
+    {
       "id": "tvk_capnhat",
       "ten": "tvk_capnhat",
-      "version": "2.5",
-      "file": "tvk_capnhat-th-2.5.rbz",
-      "sha256": "54d516cf42018cec2d21a6513ac4b25baf45afe800aa78d089fb8515072e4f2e",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.5/tvk_capnhat-th-2.5.rbz",
+      "version": "2.6",
+      "file": "tvk_capnhat-th-2.6.rbz",
+      "sha256": "046058c11070346108db294850a23f1aa4804c4ebd425be6b93d9c5c0dc0ee64",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.6/tvk_capnhat-th-2.6.rbz",
       "tat_ca": true
     }
   ],
@@ -768,5 +768,5 @@
       "t": 3600
     }
   },
-  "cap_nhat": "2026-12-09T22:41:17"
+  "cap_nhat": "2026-12-09T22:45:02"
 }
