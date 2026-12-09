@@ -22,7 +22,11 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_pl_th-1.0/tl_pl_th-1.0.tvk",
       "can_ma": true,
       "ma_hoa": true,
-      "dich": "tai_lieu"
+      "dich": "tai_lieu",
+      "xoa": [
+        "Sketchup Full PL TH",
+        ".tvk/tl_pl_th.version"
+      ]
     },
     {
       "id": "bestlib_interior_th",
@@ -32,7 +36,12 @@
       "sha256": "017ad5df799075882d942b33e358952a66e0afd886ec56da51b5299b9e8387f1",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/bestlib_interior_th-1.0/bestlib_interior_th-1.0.tvk",
       "can_ma": true,
-      "ma_hoa": true
+      "ma_hoa": true,
+      "xoa": [
+        "bestlib_interior_th",
+        "bestlib_interior_th.rb",
+        ".tvk/bestlib_interior_th.version"
+      ]
     },
     {
       "id": "nbox_light_effect",
@@ -42,7 +51,12 @@
       "sha256": "25e2c848934429d6ef9bfb80d1d56c0f291fd59f7dc066206a96df3515497379",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/nbox_light_effect-0.1.0/nbox_light_effect-0.1.0.tvk",
       "can_ma": true,
-      "ma_hoa": true
+      "ma_hoa": true,
+      "xoa": [
+        "nbox_light_effect",
+        "nbox_light_effect.rb",
+        ".tvk/nbox_light_effect.version"
+      ]
     },
     {
       "id": "sketchup_th_cnc",
@@ -52,7 +66,12 @@
       "sha256": "a9ae3e30c24e19f71b4e000cea44de597cbc72aaf755ef4b13657adb2d08bdc8",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_th_cnc-1.2.7.7/sketchup_th_cnc-1.2.7.7.tvk",
       "can_ma": true,
-      "ma_hoa": true
+      "ma_hoa": true,
+      "xoa": [
+        "uni_tools",
+        "uni_tools.rb",
+        ".tvk/sketchup_th_cnc.version"
+      ]
     },
     {
       "id": "van_materials",
@@ -62,7 +81,12 @@
       "sha256": "9c87c81c5ea41777d9755c6f2dc0266e8d88fbfd54f30ccdf2026626e07d5eba",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/van_materials-2.31/van_materials-2.31.tvk",
       "can_ma": true,
-      "ma_hoa": true
+      "ma_hoa": true,
+      "xoa": [
+        "van_materials",
+        "van_materials.rb",
+        ".tvk/van_materials.version"
+      ]
     },
     {
       "id": "dtd_th",
@@ -72,7 +96,12 @@
       "sha256": "7a73ec01ac955ff3cc75fc69ae75cd2efcb3bbb4786d94348c4477f676657823",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.3/dtd_th-2.9.3.tvk",
       "can_ma": true,
-      "ma_hoa": true
+      "ma_hoa": true,
+      "xoa": [
+        "dtd_vn",
+        "dtd_vn.rb",
+        ".tvk/dtd_th.version"
+      ]
     },
     {
       "id": "en_mode",
@@ -82,7 +111,12 @@
       "sha256": "36aa1b180f8f800b8ea24a07fc8e572aeca9a07c8ed21dc853aa9248927604c4",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.12/en_mode-1.0.12.tvk",
       "can_ma": true,
-      "ma_hoa": true
+      "ma_hoa": true,
+      "xoa": [
+        "!en_mode.rb",
+        "en_mode",
+        ".tvk/en_mode.version"
+      ]
     },
     {
       "id": "thu_vien_khach_th",
@@ -92,7 +126,12 @@
       "sha256": "252252bba9633b66a79cc16f77d425929e34c860c8fd97620c7a1c8b0a62df95",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.9/thu_vien_khach_th-2.9.9.tvk",
       "can_ma": true,
-      "ma_hoa": true
+      "ma_hoa": true,
+      "xoa": [
+        "thu_vien_khach",
+        "thu_vien_khach.rb",
+        ".tvk/thu_vien_khach_th.version"
+      ]
     },
     {
       "id": "cnc_la",
@@ -115,15 +154,19 @@
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_cnc-1.0/tl_cnc-1.0.tvk",
       "can_ma": true,
       "ma_hoa": true,
-      "dich": "tai_lieu"
+      "dich": "tai_lieu",
+      "xoa": [
+        "SketchUp CNC 2026 (Lao)",
+        ".tvk/tl_cnc.version"
+      ]
     },
     {
       "id": "tvk_capnhat",
       "ten": "tvk_capnhat",
-      "version": "2.1",
-      "file": "tvk_capnhat-th-2.1.rbz",
-      "sha256": "2fd16ee9ed6aba82681b29d00fef355fa5ab1b170899ae34a543bce66254c45f",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.1/tvk_capnhat-th-2.1.rbz",
+      "version": "2.2",
+      "file": "tvk_capnhat-th-2.2.rbz",
+      "sha256": "876fc5dfa2efa3db9dc87ecc7580d98a5a688c44f69635e53ae9497d47b69165",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.2/tvk_capnhat-th-2.2.rbz",
       "tat_ca": true
     }
   ],
@@ -507,7 +550,27 @@
         "en_mode": "87f4d5607f95466e8442d07793c5709f2c812a72fed3d36db20d3971e37cb4dc",
         "thu_vien_khach_th": "0c203df40ce64fb696b2e42e35fa7fbf1f8dd8f2b7d5dfcbb90ac60a6dc21911"
       }
+    },
+    "1d06a6ef42ecc1ed57f61d077724459d": {
+      "q": [
+        "bestlib_interior_th",
+        "dtd_th",
+        "en_mode",
+        "nbox_light_effect",
+        "thu_vien_khach_th",
+        "van_materials"
+      ],
+      "k": {
+        "dtd_th": "bfb71a0a4221057d1d23fd1daadfc50f2e7e657950a31c3776c2c3c3138a9587",
+        "thu_vien_khach_th": "5dc673be88e6a381abfd8ec892c8512d177100da686aa67d7ce6ee3557aad5d5",
+        "van_materials": "dfe198f1b6d328fbcb95c48d5957aa5402531daf8727c3ecca4eab38bbfb7f4b",
+        "bestlib_interior_th": "1f4723d040c0bb5c9ea5f82439120f36f6b7b9710f81c70a1e2c1ac60acad8b0",
+        "nbox_light_effect": "0a3db7cf1546563b1aa9ae0376939ff73851de157eff897588aeeafe20e2a5e5",
+        "en_mode": "c4d70c8a5a48677401610e11be83f6c8154bbe1b29aa3bc634fea5f1241097c5"
+      },
+      "h": 1924905600,
+      "t": 3600
     }
   },
-  "cap_nhat": "2026-12-09T07:49:36"
+  "cap_nhat": "2026-12-09T08:29:03"
 }
