@@ -673,7 +673,30 @@
         "en_mode": "739ee937add1905d9e652a8c661f8939aceb7132493016128bba63ac3655238b",
         "thu_vien_khach_th": "197818c5aa1a0fafcf407659e1e589b6d99d05b0b8ea3458e82c88750c60e206"
       }
+    },
+    "1104d2d4c0b5c7a00be294357e6e53cd": {
+      "q": [
+        "bestlib_interior_th",
+        "cnc_th",
+        "dtd_th",
+        "en_mode",
+        "nbox_light_effect",
+        "sketchup_th_cnc",
+        "thu_vien_khach_th",
+        "tl_pl_th",
+        "van_materials"
+      ],
+      "k": {
+        "cnc_th": "11a8cad7fa646fe04693bffe3ea1b9ed722fb1c43da06daa2b03bc69643b60bb",
+        "tl_pl_th": "4d1b66bcdac6a4c62d27d10e2df3691585688eeb3d91b65843fe1ff38dc2fa04",
+        "bestlib_interior_th": "71a1ce5841a7375290b40e38db28be6e7454cd58c1e74a1d3354b6087fd5b227",
+        "nbox_light_effect": "ab4aafe6fd7e8e4a9f8b3c8326455a0ab07c1e48c987033bb777453e2b30cc84",
+        "van_materials": "a07c643d8c572b1c52054fb48014a888f561df58a7f7e095557ed5f6c661b1c3",
+        "dtd_th": "dc49e9f3d57aa899a9a7c8f464c0be8cdfa9991ec02301c8f0a4e9acda738564",
+        "en_mode": "dbe17fc18a39d59c2af3243e37af142c2e4f9e4654d55a866f9a0a2a703e06d4",
+        "thu_vien_khach_th": "719f33080a340731206e19631740e2dc83770ec43dfd9a2b150601b6bdf11afb"
+      }
     }
   },
-  "cap_nhat": "2026-12-09T07:45:15"
+  "cap_nhat": "2026-12-09T12:32:47"
 }
