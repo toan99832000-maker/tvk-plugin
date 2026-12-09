@@ -146,15 +146,6 @@
       ]
     },
     {
-      "id": "tvk_capnhat",
-      "ten": "tvk_capnhat",
-      "version": "2.3",
-      "file": "tvk_capnhat-th-2.3.rbz",
-      "sha256": "cf8f9a16c2b031b46ae68da393085a749f84fcedb68b1ac933da6b5d0310895c",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.3/tvk_capnhat-th-2.3.rbz",
-      "tat_ca": true
-    },
-    {
       "id": "en_mode",
       "ten": "EN Mode (English)",
       "version": "1.0.13",
@@ -168,6 +159,15 @@
         "en_mode",
         ".tvk/en_mode.version"
       ]
+    },
+    {
+      "id": "tvk_capnhat",
+      "ten": "tvk_capnhat",
+      "version": "2.4",
+      "file": "tvk_capnhat-th-2.4.rbz",
+      "sha256": "1e30e580517ca19ee26e23fc53ddda9a580460d0eda33458483c621cc4f4befe",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.4/tvk_capnhat-th-2.4.rbz",
+      "tat_ca": true
     }
   ],
   "don": {
@@ -768,5 +768,5 @@
       "t": 3600
     }
   },
-  "cap_nhat": "2026-12-09T22:16:15"
+  "cap_nhat": "2026-12-09T22:23:45"
 }
