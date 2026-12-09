@@ -720,14 +720,17 @@
     "264284927d6d760a25bfc919fae830df": {
       "q": [
         "bestlib_interior_th",
+        "cnc_th",
         "dtd_th",
         "en_mode",
         "nbox_light_effect",
+        "sketchup_th_cnc",
         "thu_vien_khach_th",
         "tl_pl_th",
         "van_materials"
       ],
       "k": {
+        "cnc_th": "1834c564f7f26082ba1af5ef26fb1cc1593028de537c0e0bc794846621a33765",
         "tl_pl_th": "305e779366e72e81bb95fbfa8fce46f64d1e6af9bc38539b76c3ab7ef20dacd2",
         "bestlib_interior_th": "cb9e4685363e23e812f9da8aa2e6f3b925355334e5e8a2e24910b9b2dd8e5ba6",
         "nbox_light_effect": "574d83ad7c93cb85535a7114e969640625362b6f053d9910ce9e05bbebef7b0e",
@@ -758,5 +761,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-09T14:47:21"
+  "cap_nhat": "2026-12-09T15:12:03"
 }
