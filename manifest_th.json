@@ -978,7 +978,28 @@
       },
       "h": 1924905600,
       "t": 3600
+    },
+    "a09b2ccbb860c3997cf6fc73d6d85498": {
+      "q": [
+        "bestlib_interior_th",
+        "dtd_th",
+        "en_mode",
+        "nbox_light_effect",
+        "pack_layout",
+        "thu_vien_khach_th",
+        "tl_pl_th",
+        "van_materials"
+      ],
+      "k": {
+        "tl_pl_th": "7a11031b26467a37e0f4af4a72a079b4776f22a6fdaec7fc4e5c909b408d45c0",
+        "bestlib_interior_th": "cffacf616ac3dfd1824bd8770314e6d0240e37c2c2644fdceade33b8d0b3d7c2",
+        "nbox_light_effect": "485fe225c68f3b5c56c7a34874877c90832aab31e7228fb416b31d4da6975e7a",
+        "van_materials": "3bf7f18ec2253edd5bfae71fb59d214c31296ba705868e2e349a5c85bdcd9fb9",
+        "thu_vien_khach_th": "cb6918012bfdb9869dbb4e2fc3075022b5682aa650748d5f62b0cf52a1f00f32",
+        "en_mode": "750610970f0dc848e3a75339a6f3293b4538de32baf9fcaa2d3d8011b2a890ec",
+        "dtd_th": "37583dbf695f58974e0ef0e9d01ac44a8d09f478ed542edc67bb52773ee6fe74"
+      }
     }
   },
-  "cap_nhat": "2026-12-12T01:02:07"
+  "cap_nhat": "2026-12-12T02:29:04"
 }
