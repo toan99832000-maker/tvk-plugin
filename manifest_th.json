@@ -2,11 +2,26 @@
   "ban": 1,
   "goi": [
     {
+      "id": "dtd_th",
+      "ten": "SKETCHUP FULL PL",
+      "version": "2.9.4",
+      "file": "dtd_th-2.9.4.tvk",
+      "sha256": "8e65de15713ea9d3b856da6b2ee7d2ec641262c01e43b8dd087c140eb2b13641",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.4/dtd_th-2.9.4.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "dtd_vn",
+        "dtd_vn.rb",
+        ".tvk/dtd_th.version"
+      ]
+    },
+    {
       "id": "cnc_th",
       "ten": "SketchUp CNC 2026 Course (Thai)",
       "version": "1.0",
       "file": "cnc_th-1.0.tvk",
-      "sha256": "93c3da11ac5062e61de94da3a9bd4105101981b5fafdc850d7103356aa608eb7",
+      "sha256": "dcaaec87e018806129482c6bdf761d9d3de9017292245fdf7897aaf75a3360c4",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_th-1.0/cnc_th-1.0.tvk",
       "can_ma": true,
       "ma_hoa": true,
@@ -14,11 +29,53 @@
       "goc": "SketchUp_CNC_2026_TH_Setup.exe"
     },
     {
+      "id": "sketchup_th_cnc",
+      "ten": "SketchUp TH (CNC Tools)",
+      "version": "1.2.7.7",
+      "file": "sketchup_th_cnc-1.2.7.7.tvk",
+      "sha256": "59f45a91327b3f5741adaa5a944c4c9595f6ab8bb10a1fb5dd9289b23bcf80c7",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_th_cnc-1.2.7.7/sketchup_th_cnc-1.2.7.7.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "uni_tools",
+        "uni_tools.rb",
+        ".tvk/sketchup_th_cnc.version"
+      ]
+    },
+    {
+      "id": "cnc_la",
+      "ten": "SketchUp CNC 2026 Course (Lao)",
+      "version": "1.2",
+      "file": "cnc_la-1.2.tvk",
+      "sha256": "f069fe81432410e33b3d11f18b6c7290167bda42a3e6e4bf4883ddf744dc45e3",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_la-1.2/cnc_la-1.2.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "chay",
+      "goc": "SketchUp_CNC_2026_LA_Setup.exe"
+    },
+    {
+      "id": "tl_cnc",
+      "ten": "SketchUp CNC 2026 Course (Lao) - Videos",
+      "version": "1.0",
+      "file": "tl_cnc-1.0.tvk",
+      "sha256": "87a5ff4ec974dfe117fab8a94dc084229cb9d1f707c57d39cba72c7f240028ea",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_cnc-1.0/tl_cnc-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu",
+      "xoa": [
+        "SketchUp CNC 2026 (Lao)",
+        ".tvk/tl_cnc.version"
+      ]
+    },
+    {
       "id": "tl_pl_th",
       "ten": "SketchUp Full EN - Documents",
       "version": "1.0",
       "file": "tl_pl_th-1.0.tvk",
-      "sha256": "1f39cc832444f6a4c16c0b08f477abc9762f45aa3b495509068cbe5bbecea50b",
+      "sha256": "fc2a7ac76efe4ab6166e76d7c711077e54c99d8e85d8b19b8918466de6836c80",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_pl_th-1.0/tl_pl_th-1.0.tvk",
       "can_ma": true,
       "ma_hoa": true,
@@ -29,11 +86,41 @@
       ]
     },
     {
+      "id": "thu_vien_khach_th",
+      "ten": "Model Library 2026",
+      "version": "2.9.10",
+      "file": "thu_vien_khach_th-2.9.10.tvk",
+      "sha256": "6d9cc165286a82a0e41cbb4b86b8c57ba9d6039b09cd8379c876822bc9fc5679",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.10/thu_vien_khach_th-2.9.10.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "thu_vien_khach",
+        "thu_vien_khach.rb",
+        ".tvk/thu_vien_khach_th.version"
+      ]
+    },
+    {
+      "id": "van_materials",
+      "ten": "Material Library (Model Library 2026)",
+      "version": "2.31",
+      "file": "van_materials-2.31.tvk",
+      "sha256": "f2f1973962ef9414330d5a88562d001f3271cd419246253b43cb8b515616bc62",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/van_materials-2.31/van_materials-2.31.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "van_materials",
+        "van_materials.rb",
+        ".tvk/van_materials.version"
+      ]
+    },
+    {
       "id": "bestlib_interior_th",
       "ten": "BESTLIB Interior TH",
       "version": "1.0",
       "file": "bestlib_interior_th-1.0.tvk",
-      "sha256": "017ad5df799075882d942b33e358952a66e0afd886ec56da51b5299b9e8387f1",
+      "sha256": "2ff51732745ce33ed7f82664d68c859163c1a3a29ac583e4aede7c4652338254",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/bestlib_interior_th-1.0/bestlib_interior_th-1.0.tvk",
       "can_ma": true,
       "ma_hoa": true,
@@ -48,7 +135,7 @@
       "ten": "NBOX Light Effect",
       "version": "0.1.0",
       "file": "nbox_light_effect-0.1.0.tvk",
-      "sha256": "25e2c848934429d6ef9bfb80d1d56c0f291fd59f7dc066206a96df3515497379",
+      "sha256": "13522aca69395623ac2e2dd4d22bc155697b663eb2a605310f6791e792348f55",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/nbox_light_effect-0.1.0/nbox_light_effect-0.1.0.tvk",
       "can_ma": true,
       "ma_hoa": true,
@@ -59,84 +146,12 @@
       ]
     },
     {
-      "id": "sketchup_th_cnc",
-      "ten": "SketchUp TH (CNC Tools)",
-      "version": "1.2.7.7",
-      "file": "sketchup_th_cnc-1.2.7.7.tvk",
-      "sha256": "a9ae3e30c24e19f71b4e000cea44de597cbc72aaf755ef4b13657adb2d08bdc8",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/sketchup_th_cnc-1.2.7.7/sketchup_th_cnc-1.2.7.7.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "xoa": [
-        "uni_tools",
-        "uni_tools.rb",
-        ".tvk/sketchup_th_cnc.version"
-      ]
-    },
-    {
-      "id": "van_materials",
-      "ten": "Material Library (Model Library 2026)",
-      "version": "2.31",
-      "file": "van_materials-2.31.tvk",
-      "sha256": "9c87c81c5ea41777d9755c6f2dc0266e8d88fbfd54f30ccdf2026626e07d5eba",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/van_materials-2.31/van_materials-2.31.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "xoa": [
-        "van_materials",
-        "van_materials.rb",
-        ".tvk/van_materials.version"
-      ]
-    },
-    {
-      "id": "thu_vien_khach_th",
-      "ten": "Model Library 2026",
-      "version": "2.9.9",
-      "file": "thu_vien_khach_th-2.9.9.tvk",
-      "sha256": "252252bba9633b66a79cc16f77d425929e34c860c8fd97620c7a1c8b0a62df95",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/thu_vien_khach_th-2.9.9/thu_vien_khach_th-2.9.9.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "xoa": [
-        "thu_vien_khach",
-        "thu_vien_khach.rb",
-        ".tvk/thu_vien_khach_th.version"
-      ]
-    },
-    {
-      "id": "cnc_la",
-      "ten": "SketchUp CNC 2026 Course (Lao)",
-      "version": "1.2",
-      "file": "cnc_la-1.2.tvk",
-      "sha256": "8063d60f1051c697f04ff400c44ee83b2767bc47543832ce9759fce1d684f27c",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/cnc_la-1.2/cnc_la-1.2.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "dich": "chay",
-      "goc": "SketchUp_CNC_2026_LA_Setup.exe"
-    },
-    {
-      "id": "tl_cnc",
-      "ten": "SketchUp CNC 2026 Course (Lao) - Videos",
-      "version": "1.0",
-      "file": "tl_cnc-1.0.tvk",
-      "sha256": "731759117f4cc34eac814ce677641020b7686b1649185211dc7ffb4b2a651151",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_cnc-1.0/tl_cnc-1.0.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "dich": "tai_lieu",
-      "xoa": [
-        "SketchUp CNC 2026 (Lao)",
-        ".tvk/tl_cnc.version"
-      ]
-    },
-    {
       "id": "en_mode",
       "ten": "EN Mode (English)",
-      "version": "1.0.13",
-      "file": "en_mode-1.0.13.tvk",
-      "sha256": "5b59c3d769af79d05fdef125117baa2b0c78398ef45f62bbeafe35c601f3d64b",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.13/en_mode-1.0.13.tvk",
+      "version": "1.0.14",
+      "file": "en_mode-1.0.14.tvk",
+      "sha256": "7414df95177bcd522f28a03b7a284044b542b6d51dd6e865cd51466e15ab2398",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/en_mode-1.0.14/en_mode-1.0.14.tvk",
       "can_ma": true,
       "ma_hoa": true,
       "xoa": [
@@ -146,35 +161,11 @@
       ]
     },
     {
-      "id": "dtd_th",
-      "ten": "SKETCHUP FULL PL",
-      "version": "2.9.4",
-      "file": "dtd_th-2.9.4.tvk",
-      "sha256": "e9a1b18fea72deb5973446e094fa2887e33ea4a1474eed5ff00cc6370a0dfde1",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.4/dtd_th-2.9.4.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "xoa": [
-        "dtd_vn",
-        "dtd_vn.rb",
-        ".tvk/dtd_th.version"
-      ]
-    },
-    {
-      "id": "tvk_capnhat",
-      "ten": "tvk_capnhat",
-      "version": "2.6",
-      "file": "tvk_capnhat-th-2.6.rbz",
-      "sha256": "046058c11070346108db294850a23f1aa4804c4ebd425be6b93d9c5c0dc0ee64",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.6/tvk_capnhat-th-2.6.rbz",
-      "tat_ca": true
-    },
-    {
       "id": "pack_layout",
       "ten": "Pack LayOut",
       "version": "0.1.0",
       "file": "pack_layout-0.1.0.tvk",
-      "sha256": "b779aceb99f51288481923741cd1611d3745e629357e56a94eca6fd0a486f7e2",
+      "sha256": "c1edc4b47f03d3f4618272ac074ee238dec6745b3a886cd651e7067eb86b7843",
       "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/pack_layout-0.1.0/pack_layout-0.1.0.tvk",
       "can_ma": true,
       "ma_hoa": true,
@@ -183,6 +174,15 @@
         "pack_layout.rb",
         ".tvk/pack_layout.version"
       ]
+    },
+    {
+      "id": "tvk_capnhat",
+      "ten": "tvk_capnhat",
+      "version": "2.6",
+      "file": "tvk_capnhat-th-2.6.rbz",
+      "sha256": "2e5fbd2ab2894761961c11446f6ea6a264d4fa30beb638916becdf95017b75c6",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tvk_capnhat-th-2.6/tvk_capnhat-th-2.6.rbz",
+      "tat_ca": true
     }
   ],
   "don": {
@@ -1232,5 +1232,5 @@
       }
     }
   },
-  "cap_nhat": "2026-12-14T05:05:18"
+  "cap_nhat": "2026-12-14T12:08:26"
 }
