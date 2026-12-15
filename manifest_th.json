@@ -2,21 +2,6 @@
   "ban": 1,
   "goi": [
     {
-      "id": "dtd_th",
-      "ten": "SKETCHUP FULL PL",
-      "version": "2.9.4",
-      "file": "dtd_th-2.9.4.tvk",
-      "sha256": "8e65de15713ea9d3b856da6b2ee7d2ec641262c01e43b8dd087c140eb2b13641",
-      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.4/dtd_th-2.9.4.tvk",
-      "can_ma": true,
-      "ma_hoa": true,
-      "xoa": [
-        "dtd_vn",
-        "dtd_vn.rb",
-        ".tvk/dtd_th.version"
-      ]
-    },
-    {
       "id": "cnc_th",
       "ten": "SketchUp CNC 2026 Course (Thai)",
       "version": "1.0",
@@ -167,6 +152,21 @@
         "!en_mode.rb",
         "en_mode",
         ".tvk/en_mode.version"
+      ]
+    },
+    {
+      "id": "dtd_th",
+      "ten": "SKETCHUP FULL PL",
+      "version": "2.9.5",
+      "file": "dtd_th-2.9.5.tvk",
+      "sha256": "b98db56fc24293a9568ba375e9796db6e0dbd93d7639110bfc8aa09718f0c34d",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/dtd_th-2.9.5/dtd_th-2.9.5.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "dtd_vn",
+        "dtd_vn.rb",
+        ".tvk/dtd_th.version"
       ]
     }
   ],
@@ -1168,7 +1168,7 @@
       "t": 3600
     }
   },
-  "cap_nhat": "2026-12-14T23:14:34",
+  "cap_nhat": "2026-12-15T16:22:43",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
