@@ -1186,9 +1186,29 @@
         "en_mode": "1a69b0e8e3928feab724800250d034471dc416917ba5aaafb9a3b02be8a312c1",
         "dtd_th": "9d29b381e373b41a13d8189c98eef926d6d79c48f25ac6846d3f4068f6d6aba5"
       }
+    },
+    "77acfacec85b5ff6c3f8ecc976bacb45": {
+      "q": [
+        "bestlib_interior_th",
+        "dtd_th",
+        "en_mode",
+        "nbox_light_effect",
+        "thu_vien_khach_th",
+        "tl_pl_th",
+        "van_materials"
+      ],
+      "k": {
+        "tl_pl_th": "62d119f199502dfef4b15475dfff17f280326c39f27fedb80251d0eda92510e6",
+        "van_materials": "bfd67ff3f7fd25a57b7c20a757349ab20cb89e532312485c6f7332aeae6fc4b0",
+        "bestlib_interior_th": "306b36aea7ce73977b298afe6b2f7e4d3420337add82ef047668dc2b722b983b",
+        "nbox_light_effect": "abdfde235e6645f119a103d342c87d258a0c8f18d565a32651fc9b1fb5447d91",
+        "thu_vien_khach_th": "5e91c6cc2ef678db06cefbd7a55dbb16a1eae115ae09e192633933094c397125",
+        "en_mode": "e95704f28c7d0924e884ea92fbbdafeb094a261b6d2b17e1264618dc03f83954",
+        "dtd_th": "80a88bb07bdf26355cb0391a988a9752c70091f2526b2813e7e1aa6ee08c4397"
+      }
     }
   },
-  "cap_nhat": "2026-12-15T13:17:06",
+  "cap_nhat": "2026-12-15T15:47:57",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
