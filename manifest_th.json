@@ -287,6 +287,36 @@
         "rc_concept.rb",
         ".tvk/rc_concept.version"
       ]
+    },
+    {
+      "id": "tl_rc_concept",
+      "ten": "RC Concept - Video Guide (Thai)",
+      "version": "1.0",
+      "file": "tl_rc_concept-1.0.tvk",
+      "sha256": "4b9a17d209921802fc9bc0980a42b30bbffb02b84441feeb0322a9dc9d83230c",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_rc_concept-1.0/tl_rc_concept-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu",
+      "xoa": [
+        "RC Concept - วิดีโอสอนใช้งาน",
+        ".tvk/tl_rc_concept.version"
+      ]
+    },
+    {
+      "id": "tl_render_ai",
+      "ten": "Render AI - Video Guide (Thai)",
+      "version": "1.0",
+      "file": "tl_render_ai-1.0.tvk",
+      "sha256": "403a100b8ff1ef3aef5021b857cc09b359017da7a1fe5d50bc657ee1c15caddf",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/tl_render_ai-1.0/tl_render_ai-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "dich": "tai_lieu",
+      "xoa": [
+        "Render AI - วิดีโอสอนใช้งาน",
+        ".tvk/tl_render_ai.version"
+      ]
     }
   ],
   "don": {
@@ -4346,6 +4376,22 @@
         "en_mode": "533dd4575a8e56807a6310a546fb40326ee73c1b65659afaccfaf1622701b729"
       }
     },
+    "2a79b2bab7b9d4b83289c4ca8f1c95e9": {
+      "q": [
+        "rc_concept",
+        "rc_concept_lib",
+        "render_ai",
+        "tl_rc_concept",
+        "tl_render_ai"
+      ],
+      "k": {
+        "render_ai": "6128de0f893bd8f4cff4481176982233608be1eac4fc6607ad8b0b77a2afffcf",
+        "rc_concept_lib": "88a7eff9e4f70c029bc38edc09eb9d0501af4671832a2e453d9e342f39bcb42f",
+        "rc_concept": "cfe9b5c0b58b58f7a29c82eba1d0dbaa35393dfbd4b61a140ec8c4a054ee2472",
+        "tl_rc_concept": "bec27beb892710439fbd1927426ef1f26c7aab95886e5eab738d62cdfd6fa53c",
+        "tl_render_ai": "9e65c0e7cddef8f66f2afde75ebf3a0f95a0389ffb9219ac1a1e13c01ff75d39"
+      }
+    },
     "1d06a6ef42ecc1ed57f61d077724459d": {
       "q": [
         "bestlib_interior_th",
@@ -4365,21 +4411,9 @@
       },
       "h": 1924905600,
       "t": 3600
-    },
-    "2a79b2bab7b9d4b83289c4ca8f1c95e9": {
-      "q": [
-        "rc_concept",
-        "rc_concept_lib",
-        "render_ai"
-      ],
-      "k": {
-        "render_ai": "6128de0f893bd8f4cff4481176982233608be1eac4fc6607ad8b0b77a2afffcf",
-        "rc_concept_lib": "88a7eff9e4f70c029bc38edc09eb9d0501af4671832a2e453d9e342f39bcb42f",
-        "rc_concept": "cfe9b5c0b58b58f7a29c82eba1d0dbaa35393dfbd4b61a140ec8c4a054ee2472"
-      }
     }
   },
-  "cap_nhat": "2026-12-25T15:47:56",
+  "cap_nhat": "2026-12-25T23:44:55",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
