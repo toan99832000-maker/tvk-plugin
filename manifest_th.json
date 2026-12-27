@@ -4917,9 +4917,19 @@
         "en_mode": "ff00dd7ab7057ebd3e84d5cc3edbb80a8897fc2db733a872bb9c871df271dfd2",
         "bo_phao_chi": "1b6552e1b763f1b5392cd37e979f1364cd3fe3818c8692878cf3305c96b50c94"
       }
+    },
+    "c1169f815c86ad8601bb653d557114d1": {
+      "q": [
+        "bo_cua",
+        "en_mode"
+      ],
+      "k": {
+        "en_mode": "efb4489fd99e49aa4bba7e3e691447f2ce046a820b9b6bef35e4ed2edcfb2d0e",
+        "bo_cua": "bcb69411718a46f99096de832aa3dcab5614d52fd3250b193598b8672886e974"
+      }
     }
   },
-  "cap_nhat": "2026-12-27T09:14:52",
+  "cap_nhat": "2026-12-27T09:15:16",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
