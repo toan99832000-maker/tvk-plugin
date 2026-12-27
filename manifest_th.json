@@ -4749,9 +4749,23 @@
         "cnc_la": "141afc7eefae551d39428101ee34c20408a276af0956e9431a27729ed6ea3556",
         "tl_cnc": "7e20cb5fcd0979022a89e830682ff16af3d5d70afa92e0ae7fff9c6cb00375ed"
       }
+    },
+    "44e36cafe1b77f7335099e4e5098db0e": {
+      "q": [
+        "bestlib_interior_th",
+        "en_mode",
+        "nbox_light_effect",
+        "thu_vien_khach_th"
+      ],
+      "k": {
+        "bestlib_interior_th": "fb5467d670325ab21050eba2be29bf732d19185cdd161729917e463fad37c51d",
+        "nbox_light_effect": "25d5ac6245b2d58c86f82716e6f724c0fcb229d8172e79cf6d5dba2856bb1eff",
+        "thu_vien_khach_th": "ea92614af297154d0ec36fc87169333d87ced36eba4fb16f81b227b0f03d2c97",
+        "en_mode": "762d194df9f06936564454f6a36625fe962a2b72f0cdf47eb292f36cc0b1c7be"
+      }
     }
   },
-  "cap_nhat": "2026-12-27T06:58:48",
+  "cap_nhat": "2026-12-27T08:37:28",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
