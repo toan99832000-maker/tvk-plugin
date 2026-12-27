@@ -4879,67 +4879,9 @@
       },
       "h": 1924905600,
       "t": 3600
-    },
-    "f71dd3a9e886f5bf830735a7d24b2326": {
-      "q": [
-        "bo_thu_vien",
-        "en_mode"
-      ],
-      "k": {
-        "en_mode": "32402953eba886174e9201c47796fa4844edd5f207385d49b1714336b853c678",
-        "bo_thu_vien": "7ef3a9dc2f3235fb87f5afbf0fcd236811901365cd0b48a0f189450e2281422a"
-      }
-    },
-    "b5ccf816b055ea453e864599a1e2f759": {
-      "q": [
-        "bestlib_interior_th",
-        "bo_cua",
-        "bo_phao_chi",
-        "bo_thu_vien",
-        "en_mode",
-        "nbox_light_effect"
-      ],
-      "k": {
-        "bestlib_interior_th": "63a84a76eaa5bfefc56603774c9266b6a3c1f407307cc65e30bb815158923998",
-        "nbox_light_effect": "f35dbe8383edef3b7dd07f0dc13a1a1fb2d95f84fcd1e8787cd3dd008e6c794e",
-        "en_mode": "bf99eec438b7b34d23832d144e9a3b25ad164aa85b41668a5fc86ebe9245477f",
-        "bo_thu_vien": "c1302cb3537b6447bd747a86adaa88d33599d909ab723b793c1741018185a0c4",
-        "bo_phao_chi": "958dc380ae06403c4a72ff869d9cdc686b8463a855a36eb05f7550174d3e36c6",
-        "bo_cua": "a6911b968c26171ce0496b4cb6f347234dc109eca1cee8439ddc987e03f4f5fc"
-      }
-    },
-    "a0827482764410838d1e337ff086349f": {
-      "q": [
-        "bo_phao_chi",
-        "en_mode"
-      ],
-      "k": {
-        "en_mode": "ff00dd7ab7057ebd3e84d5cc3edbb80a8897fc2db733a872bb9c871df271dfd2",
-        "bo_phao_chi": "1b6552e1b763f1b5392cd37e979f1364cd3fe3818c8692878cf3305c96b50c94"
-      }
-    },
-    "c1169f815c86ad8601bb653d557114d1": {
-      "q": [
-        "bo_cua",
-        "en_mode"
-      ],
-      "k": {
-        "en_mode": "efb4489fd99e49aa4bba7e3e691447f2ce046a820b9b6bef35e4ed2edcfb2d0e",
-        "bo_cua": "bcb69411718a46f99096de832aa3dcab5614d52fd3250b193598b8672886e974"
-      }
-    },
-    "07339afc1d9342bd9e5956f6e5028602": {
-      "q": [
-        "bo_ai_render",
-        "en_mode"
-      ],
-      "k": {
-        "en_mode": "44cfe86e03c83ba85258b3700e19bc1f6218bde8aa64b4f62c4f4906d0c8fa1f",
-        "bo_ai_render": "562b774138ab6a648e68b6ff561fc5b3627efcad3ff9d02774b08a44f2ee2fea"
-      }
     }
   },
-  "cap_nhat": "2026-12-27T09:15:41",
+  "cap_nhat": "2026-12-27T09:26:07",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
