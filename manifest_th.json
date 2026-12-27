@@ -4499,9 +4499,33 @@
         "rc_concept_lib": "bfe8d33c9ab6e534b2cb070d6099d47aa9c7bc4c08bac2750dd3236f43d316c1",
         "rc_concept": "cbe13d6982230695546f66043d29235beba5ed7afde65c0e5cac5c0ffd733a29"
       }
+    },
+    "b47c77ae6715b96f6a7d749aa8795c39": {
+      "q": [
+        "rc_concept",
+        "rc_concept_lib",
+        "tl_rc_concept"
+      ],
+      "k": {
+        "rc_concept_lib": "e27e6930d63ffa51bfa3716e30428ba0da9f5b91e76fba63e79c07cf23aef85a",
+        "rc_concept": "d2f5a527dd88b3a0f6c453c518915c1f765720db48cc775994c32925cd9a54f8",
+        "tl_rc_concept": "b3a586043eb815e76bf64de789481f5e7b141fd3f3e87e4f5594d8589cb9127e"
+      }
+    },
+    "a220356ad1a14a98fae6fc0b495fc22d": {
+      "q": [
+        "rc_concept",
+        "rc_concept_lib",
+        "tl_rc_concept"
+      ],
+      "k": {
+        "rc_concept_lib": "77dd8667d7e2fae6f924f4b52b1415272c74bd2364c773d0575b895f433eacc2",
+        "rc_concept": "e78c90f7bc866844db9e57cd76a7e6736ad11257444c657b7a75ebe58fdc789f",
+        "tl_rc_concept": "ad84e1b3c17075ab7686e1228ed8b7f47b4d88921d2cb5bfdc24c1704c003d27"
+      }
     }
   },
-  "cap_nhat": "2026-12-27T06:57:10",
+  "cap_nhat": "2026-12-27T06:57:41",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
