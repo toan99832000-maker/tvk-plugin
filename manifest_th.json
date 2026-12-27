@@ -4907,9 +4907,19 @@
         "bo_phao_chi": "958dc380ae06403c4a72ff869d9cdc686b8463a855a36eb05f7550174d3e36c6",
         "bo_cua": "a6911b968c26171ce0496b4cb6f347234dc109eca1cee8439ddc987e03f4f5fc"
       }
+    },
+    "a0827482764410838d1e337ff086349f": {
+      "q": [
+        "bo_phao_chi",
+        "en_mode"
+      ],
+      "k": {
+        "en_mode": "ff00dd7ab7057ebd3e84d5cc3edbb80a8897fc2db733a872bb9c871df271dfd2",
+        "bo_phao_chi": "1b6552e1b763f1b5392cd37e979f1364cd3fe3818c8692878cf3305c96b50c94"
+      }
     }
   },
-  "cap_nhat": "2026-12-27T09:14:18",
+  "cap_nhat": "2026-12-27T09:14:52",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
