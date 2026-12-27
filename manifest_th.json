@@ -4879,9 +4879,19 @@
       },
       "h": 1924905600,
       "t": 3600
+    },
+    "f71dd3a9e886f5bf830735a7d24b2326": {
+      "q": [
+        "bo_thu_vien",
+        "en_mode"
+      ],
+      "k": {
+        "en_mode": "32402953eba886174e9201c47796fa4844edd5f207385d49b1714336b853c678",
+        "bo_thu_vien": "7ef3a9dc2f3235fb87f5afbf0fcd236811901365cd0b48a0f189450e2281422a"
+      }
     }
   },
-  "cap_nhat": "2026-12-27T16:13:03",
+  "cap_nhat": "2026-12-27T09:13:58",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
