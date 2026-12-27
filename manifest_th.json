@@ -4739,9 +4739,19 @@
         "dtd_th": "ac35fdc2122aa06a5f6c0ad953c5e2fa057e6d189239bc8371e75a78497619b1",
         "en_mode": "eda72560b812456502fc3860a4d91d87f825ecbe3cf3878a63a98c64342478ff"
       }
+    },
+    "e3d320ca934ef562be854915e35933c6": {
+      "q": [
+        "cnc_la",
+        "tl_cnc"
+      ],
+      "k": {
+        "cnc_la": "141afc7eefae551d39428101ee34c20408a276af0956e9431a27729ed6ea3556",
+        "tl_cnc": "7e20cb5fcd0979022a89e830682ff16af3d5d70afa92e0ae7fff9c6cb00375ed"
+      }
     }
   },
-  "cap_nhat": "2026-12-27T06:58:26",
+  "cap_nhat": "2026-12-27T06:58:48",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
