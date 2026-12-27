@@ -4927,9 +4927,19 @@
         "en_mode": "efb4489fd99e49aa4bba7e3e691447f2ce046a820b9b6bef35e4ed2edcfb2d0e",
         "bo_cua": "bcb69411718a46f99096de832aa3dcab5614d52fd3250b193598b8672886e974"
       }
+    },
+    "07339afc1d9342bd9e5956f6e5028602": {
+      "q": [
+        "bo_ai_render",
+        "en_mode"
+      ],
+      "k": {
+        "en_mode": "44cfe86e03c83ba85258b3700e19bc1f6218bde8aa64b4f62c4f4906d0c8fa1f",
+        "bo_ai_render": "562b774138ab6a648e68b6ff561fc5b3627efcad3ff9d02774b08a44f2ee2fea"
+      }
     }
   },
-  "cap_nhat": "2026-12-27T09:15:16",
+  "cap_nhat": "2026-12-27T09:15:41",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
