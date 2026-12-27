@@ -182,6 +182,35 @@
         "archvault_render_ai",
         "archvault_render_ai.rb",
         ".tvk/render_ai.version"
+      ],
+      "tin": [
+        {
+          "v": "0.6.0.1",
+          "ngay": "27/12/2026",
+          "nd": {
+            "en": [
+              "Added Malay"
+            ],
+            "th": [
+              "เพิ่มภาษามาเลย์"
+            ],
+            "lo": [
+              "ເພີ່ມພາສາມາເລ"
+            ],
+            "km": [
+              "បន្ថែមភាសាម៉ាឡេ"
+            ],
+            "id": [
+              "Menambahkan bahasa Melayu"
+            ],
+            "fil": [
+              "Idinagdag ang wikang Malay"
+            ],
+            "ms": [
+              "Menambah bahasa Melayu"
+            ]
+          }
+        }
       ]
     },
     {
@@ -286,6 +315,35 @@
         "rc_concept",
         "rc_concept.rb",
         ".tvk/rc_concept.version"
+      ],
+      "tin": [
+        {
+          "v": "0.1.2",
+          "ngay": "27/12/2026",
+          "nd": {
+            "en": [
+              "Added Khmer, Indonesian, Filipino and Malay"
+            ],
+            "th": [
+              "เพิ่มภาษาเขมร อินโดนีเซีย ฟิลิปปินส์ และมาเลย์"
+            ],
+            "lo": [
+              "ເພີ່ມພາສາຂະເໝນ, ອິນໂດເນເຊຍ, ຟີລິບປິນ ແລະ ມາເລ"
+            ],
+            "km": [
+              "បន្ថែមភាសាខ្មែរ ឥណ្ឌូនេស៊ី ហ្វីលីពីន និងម៉ាឡេ"
+            ],
+            "id": [
+              "Menambahkan bahasa Khmer, Indonesia, Filipina, dan Melayu"
+            ],
+            "fil": [
+              "Idinagdag ang Khmer, Indonesian, Filipino at Malay"
+            ],
+            "ms": [
+              "Menambah bahasa Khmer, Indonesia, Filipina dan Melayu"
+            ]
+          }
+        }
       ]
     },
     {
@@ -316,6 +374,66 @@
       "xoa": [
         "Render AI - วิดีโอสอนใช้งาน",
         ".tvk/tl_render_ai.version"
+      ]
+    },
+    {
+      "id": "bo_thu_vien",
+      "ten": "Model Library 2026 (Library)",
+      "version": "1.0",
+      "file": "bo_thu_vien-1.0.tvk",
+      "sha256": "024ca5cd62440e2af412a0b854e60548696cb1fc1348d61c09ab8089d299e7c1",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/bo_thu_vien-1.0/bo_thu_vien-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "thu_vien_khach",
+        "thu_vien_khach.rb",
+        ".tvk/bo_thu_vien.version"
+      ]
+    },
+    {
+      "id": "bo_phao_chi",
+      "ten": "Molding & Sets",
+      "version": "1.0",
+      "file": "bo_phao_chi-1.0.tvk",
+      "sha256": "13ccb691288063da1f4a09d04c264b69639d495a179aa7a02dd51d67fa3ccb88",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/bo_phao_chi-1.0/bo_phao_chi-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "thu_vien_khach",
+        "thu_vien_khach.rb",
+        ".tvk/bo_phao_chi.version"
+      ]
+    },
+    {
+      "id": "bo_cua",
+      "ten": "Doors & Windows",
+      "version": "1.0",
+      "file": "bo_cua-1.0.tvk",
+      "sha256": "70c65a21d5ee63c6081f364ca04d464ab726679e81931bded600f7a2136effc9",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/bo_cua-1.0/bo_cua-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "thu_vien_khach",
+        "thu_vien_khach.rb",
+        ".tvk/bo_cua.version"
+      ]
+    },
+    {
+      "id": "bo_ai_render",
+      "ten": "AI Render Studio",
+      "version": "1.0",
+      "file": "bo_ai_render-1.0.tvk",
+      "sha256": "b6b5722c0a7b8e66d85e549968d6ec1b5a89f15de2b31b7257a9a195fa65f0a9",
+      "url": "https://github.com/toan99832000-maker/tvk-plugin/releases/download/bo_ai_render-1.0/bo_ai_render-1.0.tvk",
+      "can_ma": true,
+      "ma_hoa": true,
+      "xoa": [
+        "thu_vien_khach",
+        "thu_vien_khach.rb",
+        ".tvk/bo_ai_render.version"
       ]
     }
   ],
@@ -352,6 +470,18 @@
       "k": {
         "nbox_light_effect": "a1b933a16d5f0a69b3341b41d900171fddc67a9b4c56399e5e2d0f976c431859",
         "en_mode": "5bcc2b4c5d8956301af534f685462fd7e9f6e751bb9ffcfe061a6a61431fd184"
+      }
+    },
+    "19da0c37c952ce433a1c8c52c21123e1": {
+      "q": [
+        "dtd_th",
+        "en_mode",
+        "tl_pl_th"
+      ],
+      "k": {
+        "tl_pl_th": "b32d3e2daaba3c9191cf1f93e968bd172265f29beef8072018b38a285a4bc9ba",
+        "dtd_th": "f3c549576f61940911865d732a9d9598c7b7d1e0768fc325afb24b53b7b0cf43",
+        "en_mode": "febd0932b425223b498905688ba4fc9e8dba12d3ae7e7b738b8ef167ffd55c70"
       }
     },
     "d488b0ffff84107a132c82540e1f90d8": {
@@ -4468,26 +4598,6 @@
         "en_mode": "5048891b1018852c347e8817120dfbe3272a1d81f12d8b5adf19c5820f565ef3"
       }
     },
-    "1d06a6ef42ecc1ed57f61d077724459d": {
-      "q": [
-        "bestlib_interior_th",
-        "dtd_th",
-        "en_mode",
-        "nbox_light_effect",
-        "thu_vien_khach_th",
-        "van_materials"
-      ],
-      "k": {
-        "van_materials": "dfe198f1b6d328fbcb95c48d5957aa5402531daf8727c3ecca4eab38bbfb7f4b",
-        "bestlib_interior_th": "1f4723d040c0bb5c9ea5f82439120f36f6b7b9710f81c70a1e2c1ac60acad8b0",
-        "nbox_light_effect": "0a3db7cf1546563b1aa9ae0376939ff73851de157eff897588aeeafe20e2a5e5",
-        "thu_vien_khach_th": "5dc673be88e6a381abfd8ec892c8512d177100da686aa67d7ce6ee3557aad5d5",
-        "dtd_th": "bfb71a0a4221057d1d23fd1daadfc50f2e7e657950a31c3776c2c3c3138a9587",
-        "en_mode": "c4d70c8a5a48677401610e11be83f6c8154bbe1b29aa3bc634fea5f1241097c5"
-      },
-      "h": 1924905600,
-      "t": 3600
-    },
     "13af5c6e7e3c226225d3a43f026f3d39": {
       "q": [
         "rc_concept",
@@ -4749,9 +4859,29 @@
         "cnc_la": "141afc7eefae551d39428101ee34c20408a276af0956e9431a27729ed6ea3556",
         "tl_cnc": "7e20cb5fcd0979022a89e830682ff16af3d5d70afa92e0ae7fff9c6cb00375ed"
       }
+    },
+    "1d06a6ef42ecc1ed57f61d077724459d": {
+      "q": [
+        "bestlib_interior_th",
+        "dtd_th",
+        "en_mode",
+        "nbox_light_effect",
+        "thu_vien_khach_th",
+        "van_materials"
+      ],
+      "k": {
+        "van_materials": "dfe198f1b6d328fbcb95c48d5957aa5402531daf8727c3ecca4eab38bbfb7f4b",
+        "bestlib_interior_th": "1f4723d040c0bb5c9ea5f82439120f36f6b7b9710f81c70a1e2c1ac60acad8b0",
+        "nbox_light_effect": "0a3db7cf1546563b1aa9ae0376939ff73851de157eff897588aeeafe20e2a5e5",
+        "thu_vien_khach_th": "5dc673be88e6a381abfd8ec892c8512d177100da686aa67d7ce6ee3557aad5d5",
+        "dtd_th": "bfb71a0a4221057d1d23fd1daadfc50f2e7e657950a31c3776c2c3c3138a9587",
+        "en_mode": "c4d70c8a5a48677401610e11be83f6c8154bbe1b29aa3bc634fea5f1241097c5"
+      },
+      "h": 1924905600,
+      "t": 3600
     }
   },
-  "cap_nhat": "2026-12-27T08:38:06",
+  "cap_nhat": "2026-12-27T16:13:03",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
