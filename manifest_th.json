@@ -4907,9 +4907,25 @@
         "rc_concept_lib": "5fe0141cd988e5c94d06f77f11dd8cd4d497c273d65a75db66668ed8e49b51cb",
         "rc_concept": "31f18e8937fa1b2b4e67fc023368d3b47306452d21c8a5874f930e0d06b02d49"
       }
+    },
+    "18909bbb85c17a2b06f979f163bb407a": {
+      "q": [
+        "rc_concept",
+        "rc_concept_lib",
+        "render_ai",
+        "tl_rc_concept",
+        "tl_render_ai"
+      ],
+      "k": {
+        "render_ai": "746894fcc69d2d878757e6630d9873f30f24d4a5c64ca710e3c077b9da433480",
+        "rc_concept_lib": "f0a0698c2ea31701eb2240ec75a9523143da8bf76f5eb9d4b292177a3fbf04ef",
+        "rc_concept": "7e3c0058d906c9f1ca636a2011fb3478aab149da99ea6e36b615abf6664426e6",
+        "tl_rc_concept": "9239a036c4bb8be2d66794d525d2e06c13b67b8ddf6a8dfdd84b1e30fc66c76f",
+        "tl_render_ai": "296c5fe1f151d9eba31721f710a648ca3315efe92dbd4a697a0824cebee1d982"
+      }
     }
   },
-  "cap_nhat": "2026-12-29T01:56:52",
+  "cap_nhat": "2026-12-29T08:56:28",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
