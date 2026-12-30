@@ -4951,9 +4951,17 @@
         "rc_concept": "c6db1a7ee687546d202dc86ba4b7c23e2356a0944bfc859a18878ca84a4aba23",
         "tl_rc_concept": "524711c9b508a26efaf0f6f64ac5b1fa9e38af27e07020b922e844b858fac80c"
       }
+    },
+    "142cc294298faeadee5d9d917193a86c": {
+      "q": [
+        "render_ai"
+      ],
+      "k": {
+        "render_ai": "199d270b6a36db4297fd3c384b8d706b74fe9539c9e74ff341d77902d8313b49"
+      }
     }
   },
-  "cap_nhat": "2026-12-29T13:26:45",
+  "cap_nhat": "2026-12-30T03:56:35",
   "go_bo": {
     "pack_layout": [
       "pack_layout",
